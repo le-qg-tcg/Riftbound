@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Ma collection Riftbound</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Riftbound"><meta name="theme-color" content="#1c3fd1"><link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png"><link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101218);--ink:light-dark(#12141c,#f1f2f6);--mut:light-dark(#5a5f70,#a4a9ba);--line:light-dark(#e3e5ec,#292d3a);--soft:light-dark(#f1f3f8,#1a1d27);--blue:light-dark(#1c3fd1,#2445c9);--link:light-dark(#1c3fd1,#9db0ff);--sun:#ffc933;--up:light-dark(#0a7a45,#4fd395);--dn:light-dark(#c4262e,#ff8b8b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip;padding-bottom:96px}
+h1,h2,h3,p{margin:0}h2{font-size:21px;line-height:1.2;font-weight:700;font-stretch:112%}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.w{max-width:960px;margin:0 auto;padding:0 16px}.n{font-variant-numeric:tabular-nums}.mut{color:var(--mut);font-size:14px}
+.up{color:var(--up)}.dn{color:var(--dn)}[hidden]{display:none!important}
+.btn{min-height:46px;padding:10px 18px;border:0;border-radius:10px;background:var(--blue);color:#fff;font-weight:650;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.btn.alt{background:var(--soft);color:var(--ink)}.btn.sun{background:var(--sun);color:#12141c}.btn:disabled{opacity:.55}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.hero{background:var(--blue);color:#fff}.hero .w{padding-top:14px}
+.top{display:flex;justify-content:space-between;align-items:center;min-height:36px;font-weight:650;font-size:15px;gap:10px}
+.val{font-size:clamp(40px,12vw,60px);line-height:1.05;font-weight:750;font-stretch:112%;margin:14px 0 8px}
+.pl{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}.pl b{font-weight:700}
+#chart{display:block;width:100%;height:200px;margin-top:10px;touch-action:pan-y}
+.per{display:flex;gap:6px;padding-bottom:16px}.per button{min-height:44px;min-width:56px;border:0;border-radius:9px;background:transparent;color:#fff;font-weight:600}.per button[aria-pressed=true]{background:#fff;color:#1c3fd1}
+.hint{font-size:14px;padding-bottom:16px;color:#e4e9ff}
+.sec{padding-top:26px}.sh{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}
+.sh select{min-height:44px;border:1px solid var(--line);border-radius:9px;background:var(--bg);padding:0 10px}
+.row{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;text-align:start;background:none;border:0;border-bottom:1px solid var(--line);padding:11px 0;min-height:70px}
+.row b{display:block;font-weight:650;line-height:1.25}.row .r{text-align:end;white-space:nowrap}.row .r b{font-size:17px}
+.row small{font-size:13.5px;color:var(--mut)}.row small.up{color:var(--up)}.row small.dn{color:var(--dn)}
+.art{width:64px;height:89px;border-radius:6px;display:block;object-fit:cover}
+.empty{background:var(--soft);border-radius:14px;padding:22px 18px;display:grid;gap:12px;justify-items:start}
+</style>
+<main>
+<section id="v-portefeuille">
+ <div class="hero"><div class="w">
+  <div class="top"><h1 style="font-size:15px">Ma collection Riftbound</h1></div>
+  <div class="val n" id="total">0,00 €</div>
+  <div class="pl n" id="pl"></div>
+  <svg id="chart" role="img" aria-label="Évolution de la valeur"></svg>
+  <div class="per" id="per"><button data-d="30">1 M</button><button data-d="90">3 M</button><button data-d="365">1 A</button><button data-d="9999" aria-pressed="true">Tout</button></div>
+  <p class="hint" id="chint"></p>
+ </div></div>
+ <div class="w sec"><div class="sh"><h2>Mes cartes</h2><select id="psort" aria-label="Trier mes cartes"><option value="val">Valeur</option><option value="gain">Gain</option><option value="name">Nom</option><option value="new">Ajout récent</option></select></div><div id="hold"></div></div>
+ <div class="w sec"><div class="sh"><h2>Ce qui bouge sur Cardmarket</h2></div><p class="mut">Tendance du jour comparée à la moyenne des 30 derniers jours.</p><div id="movers"></div></div>
+</section>
+
+<style>
+.bar{position:sticky;top:0;background:var(--bg);z-index:3;padding:14px 0 10px;border-bottom:1px solid var(--line)}
+.bar input,.f input,.f select{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:10px;background:var(--soft);padding:0 14px;font-size:16px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:8px}.two select{width:100%;min-height:44px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);padding:0 10px;font-size:16px}
+</style>
+<section id="v-cartes" hidden><div class="w">
+ <div class="bar"><input id="q" type="search" placeholder="Chercher une carte (nom anglais)" aria-label="Chercher une carte" autocomplete="off"><div class="two"><select id="fexp" aria-label="Extension"></select><select id="csort" aria-label="Trier"><option value="price">Plus chères</option><option value="up">Plus fortes hausses</option><option value="dn">Plus fortes baisses</option><option value="name">Nom A-Z</option></select></div></div>
+ <p class="mut" id="cnt" style="padding:10px 0 0"></p><div id="cards"></div>
+ <div style="padding:16px 0;display:flex;gap:10px;flex-wrap:wrap"><button class="btn alt" id="more">Afficher plus</button><button class="btn alt" id="free">Ajouter une carte à la main</button></div>
+</div></section>
+
+<style>
+.vis{position:absolute;opacity:0;width:1px;height:1px}.vis:focus-visible+label{outline:3px solid var(--sun)}
+</style>
+<style>
+.st{display:grid;gap:14px;margin-top:14px}.st>div{border-bottom:1px solid var(--line);padding-bottom:14px}.st a{color:var(--link);font-weight:600;overflow-wrap:anywhere;display:inline-block;padding:10px 0}
+.big{font-size:32px;font-weight:750;line-height:1.1}
+</style>
+<section id="v-donnees" hidden><div class="w sec">
+ <h2>Cartes et prix Cardmarket</h2>
+ <div class="st"><div><div class="big n" id="dcount"></div><p class="mut" id="ddate"></p></div>
+ <div><h3 style="font-size:17px">Sauvegarder ma collection</h3><p class="mut">Ta collection est enregistrée sur cet appareil. Garde une copie, surtout avant de changer de téléphone.</p><div class="act" style="margin-top:10px"><button class="btn" id="bk">Télécharger</button><button class="btn alt" id="bc">Copier</button></div><input class="vis" type="file" id="rs" accept=".json,application/json,text/plain"><label class="btn alt" for="rs" style="cursor:pointer;width:100%;margin-top:10px">Restaurer une sauvegarde</label><p id="bm" aria-live="polite" style="padding-top:8px"></p></div>
+ <div><h3 style="font-size:17px">À savoir sur les prix</h3><p class="mut">Le prix affiché est la « tendance » Cardmarket en euros. Cardmarket ne donne pas un prix par langue dans ce fichier : si ta version chinoise ou française vaut autre chose, mets ton propre prix sur la carte. Les extensions sans nom connu portent leur numéro Cardmarket.</p></div>
+ <p class="mut">Projet de fan non officiel, sans lien avec Riot Games ni Cardmarket. Illustrations © Riot Games, affichées depuis son serveur, liste fournie par Riftcodex. Prix : Cardmarket.</p></div>
+</div></section>
+</main>
+
+<style>
+nav{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);z-index:5}nav div{max-width:560px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+nav a{min-height:62px;display:grid;place-items:center;align-content:center;gap:3px;color:var(--mut);text-decoration:none;font-size:13px;font-weight:600}nav a[aria-current]{color:var(--link)}nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);width:100%;max-width:560px;max-height:92dvh;margin:auto auto 0;border-radius:20px 20px 0 0}dialog::backdrop{background:#080a12a8}
+dialog{overflow-x:hidden}.dl{padding:20px 16px 24px;display:grid;grid-template-columns:minmax(0,1fr);gap:16px;position:relative}.f input[type=date]{appearance:none;-webkit-appearance:none;text-align:start}.dh{display:grid;grid-template-columns:74px minmax(0,1fr);gap:14px;align-items:center}.dh .art{width:74px;height:102px}.dh.ph{grid-template-columns:132px minmax(0,1fr)}.dh.ph .art{width:132px;height:184px;border-radius:9px}
+.pr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.pr div{background:var(--soft);border-radius:10px;padding:10px}.pr b{display:block;font-size:17px}.pr span{font-size:13px;color:var(--mut)}
+.f{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}.f label{font-size:14px;font-weight:600;display:grid;gap:5px}.f .all{grid-column:1/-1}
+.lg{display:flex;flex-wrap:wrap;gap:8px}.lg button{min-height:46px;padding:0 13px;border:1.5px solid var(--line);border-radius:10px;background:none;font-weight:600}.lg button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.act{display:flex;gap:10px}.act .btn{flex:1}
+#toast{position:fixed;left:16px;right:16px;bottom:78px;max-width:480px;margin:auto;background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;gap:12px;z-index:9}#toast button{background:none;border:0;color:inherit;font-weight:750;min-height:44px;text-decoration:underline}
+</style>
+<nav aria-label="Navigation"><div>
+<a href="#portefeuille"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-9M15 6h6v6"/></svg>Portefeuille</a>
+<a href="#cartes"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>Cartes</a>
+<a href="#donnees"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 10-2 6M20 5v6h-6"/></svg>Données</a></div></nav>
+<dialog id="dlg" aria-label="Carte"></dialog><div id="toast" role="status" hidden></div>
+
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const eur=v=>v==null||!isFinite(v)?'—':v.toLocaleString('fr-FR',{style:'currency',currency:'EUR'});
+const pct=v=>(v>=0?'+':'−')+Math.abs(v*100).toLocaleString('fr-FR',{maximumFractionDigits:1})+' %';
+const sg=v=>(v>=0?'+':'−')+eur(Math.abs(v)),cl=v=>v>=0?'up':'dn';
+const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const today=()=>{const d=new Date;return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const fd=s=>{const[a,b,c]=String(s).slice(0,10).split('-').map(Number);return new Date(a,b-1,c).toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'})};
+const EXP={6286:'Origins',6289:'Proving Grounds',6399:'Spiritforged',6491:'Unleashed',6587:'Vendetta',6659:'Radiance',6921:'Radiance (n° 6921)',6322:'Promos',6483:'Promos (2)'};
+const CODE={OGN:6286,OGS:6289,SFD:6399,UNL:6491,VEN:6587};
+const LANG={EN:'Anglais',FR:'Français',ZH:'Chinois simplifié',ZT:'Chinois traditionnel',KO:'Coréen'};
+const ename=e=>EXP[e]||(e?'Extension n° '+e:'Hors liste');
+let cat=new Map,groups=new Map,price=new Map,pdate='',cdate='',full=false,holds=new Map,hist=[],mode='wait',shown=40,days=9999,draft=null;
+
+/* --- données --- */
+function setCat(rows,date){cat=new Map;groups=new Map;cdate=date;for(const l of rows.split('\n')){const p=l.split('|');if(p.length<3)continue;const c={id:+p[0],name:p[1],e:+p[2],k:norm(p[1])};cat.set(c.id,c);const g=c.k+'/'+c.e;groups.has(g)?groups.get(g).push(c.id):groups.set(g,[c.id])}full=cat.size>800}
+function setPrice(rows,date){price=new Map;pdate=date;for(const l of rows.split('\n')){const p=l.split(',');if(p.length<3)continue;const f=i=>p[i]===''||p[i]==null||!isFinite(+p[i])?null:+p[i];price.set(+p[0],[f(1),f(2),f(3),f(4),f(5),f(6),date])}}
+let imgs={};
+/* prix = [mini, tendance, moy7, moy30, mini foil, tendance foil, date] ; hist prend le dessus s'il est plus récent */
+const P=id=>price.get(+id)||null;
+const unit=(a,foil)=>a?(foil&&a[5]>0?a[5]:a[1]):null;
+const cur=h=>h.manual!=null?h.manual:unit(P(h.pid),h.foil);
+const old=(h,i)=>{if(h.manual!=null)return h.manual;const a=P(h.pid);return a?(h.foil&&a[5]>0?a[5]:a[i]??a[1]):null};
+const info=h=>cat.get(+h.pid)||{name:h.name||'Carte',e:h.e||0};
+const ver=c=>{const g=groups.get(c.k+'/'+c.e);return g&&g.length>1?' · version '+(g.indexOf(c.id)+1)+'/'+g.length:''};
+function art(name,e){let s=7;for(const c of name)s=(s*31+c.charCodeAt(0))>>>0;const F=['#c8372d','#2a8f63','#2f6fd0','#d9772b','#7a4bb0','#c9a227'],a=F[s%6],b=F[(s>>>5)%6===s%6?(s+2)%6:(s>>>5)%6],n=3+(s>>>8)%5,r=(s>>>3)%90;let g='';for(let i=0;i<n;i++)g+=`<path d="M22 24l${5+(s>>>i)%5} -15l-${3+(s>>>(i+4))%5} -3z" transform="rotate(${r+i*360/n} 22 24)"/>`;return`<svg class="art" viewBox="0 0 44 60" aria-hidden="true"><rect width="44" height="60" rx="4" fill="${a}"/><path d="M0 40L44 ${18+s%16}V60H0z" fill="${b}"/><g fill="#fff" fill-opacity=".9">${g}</g><circle cx="22" cy="24" r="3.4" fill="${a}"/><rect x="4" y="47" width="36" height="9" rx="2" fill="#fff"/><text x="22" y="54" text-anchor="middle" font-size="7" font-weight="700" fill="#12141c">${esc(name.replace(/[^A-Za-z0-9 ]/g,'').slice(0,8))}</text></svg>`}
+
+/* --- photos : une par carte (clé = idProduct, ou id de la ligne pour une carte ajoutée à la main) --- */
+let photos=new Map,idb=null;
+const box=(m,f)=>new Promise((ok,no)=>{if(!idb)return no();const q=f(idb.transaction('p',m).objectStore('p'));q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)});
+function openIdb(){try{const q=indexedDB.open('riftbound',1);q.onupgradeneeded=()=>q.result.createObjectStore('p');q.onsuccess=async()=>{idb=q.result;try{const k=await box('readonly',s=>s.getAllKeys()),v=await box('readonly',s=>s.getAll());k.forEach((x,i)=>photos.set(x,URL.createObjectURL(new Blob([v[i]],{type:'image/jpeg'}))));draw();cards()}catch(e){}}}catch(e){}}
+const src=(key,w)=>{const p=photos.get(String(key));if(p)return p;const i=imgs[key];return i&&/^[\w.-]+$/.test(i[0])?`https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/${i[0]}?accountingTag=RB&w=${w}&fm=webp&q=80`:''};
+const pic=(key,name,e,w=200)=>{const u=src(key,w);return u?`<img class="art" loading="lazy" src="${esc(u)}" alt="${esc(name)}" data-n="${esc(name)}" data-e="${esc(e)}">`:art(name,e)};
+document.addEventListener('error',e=>{const i=e.target;if(i.matches?.('img.art[data-n]'))i.outerHTML=art(i.dataset.n,+i.dataset.e)},true);
+async function shrink(f,max){const u=URL.createObjectURL(f),im=new Image;im.src=u;await im.decode();const k=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);return new Promise(r=>c.toBlob(r,'image/jpeg',.85))}
+async function setPhoto(key,f){key=String(key);try{const b=await shrink(f,900),a=await b.arrayBuffer();await box('readwrite',s=>s.put(a,key));photos.set(key,URL.createObjectURL(b));draw();cards()}catch(e){toast('La photo n’a pas été enregistrée. Réessaie.')}}
+
+/* --- stockage --- */
+const LS='riftbound-holdings';
+function save(id,h){holds.set(id,h);local();draw()}
+function drop(id){const h=holds.get(id);holds.delete(id);local();draw();toast(info(h).name+' retirée.',()=>save(id,h))}
+function local(){try{localStorage.setItem(LS,JSON.stringify([...holds]))}catch(e){toast('Enregistrement impossible : le stockage du navigateur est bloqué ou plein.')}}
+function loadLocal(){if(mode!=='wait')return;mode='local';try{holds=new Map(JSON.parse(localStorage.getItem(LS)||'[]'))}catch(e){}draw()}
+const get=async(u,j)=>{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw Error(r.status);return j?r.json():r.text()};
+let loaded=false,failed=false;
+async function boot(){
+ loadLocal();openIdb();navigator.storage?.persist?.().catch(()=>{});
+ try{const m=await get('data/meta.json',1),[c,p,i]=await Promise.all([get('data/catalog.txt'),get('data/prices.txt'),get('data/images.json',1).catch(()=>({}))]);
+  imgs=i;setCat(c,m.catalog);setPrice(p,m.prices);loaded=true;exps();draw();cards();
+  const H=await Promise.all((m.months||[]).slice(-13).map(x=>get('data/h/'+x+'.json',1).catch(()=>({}))));
+  hist=H.flatMap(x=>Object.entries(x)).map(([date,p])=>({date,p})).sort((a,b)=>a.date<b.date?1:-1);chart();$('per').hidden=hist.length<2||!holds.size}
+ catch(e){failed=true;draw();cards()}
+}
+let last=Date.now();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-last>36e5){last=Date.now();boot2()}});
+const boot2=()=>get('data/meta.json',1).then(m=>{if(m.prices!==pdate&&!$('dlg').open)location.reload()}).catch(()=>{});
+
+/* --- portefeuille --- */
+const sum=f=>{let t=0;for(const h of holds.values())t+=(f(h)||0)*h.qty;return t};
+function draw(){
+ const v=sum(cur),cost=sum(h=>h.buy!=null&&cur(h)!=null?h.buy:0),worth=sum(h=>h.buy!=null?cur(h):0),w7=sum(h=>old(h,2)),n=[...holds.values()].reduce((a,h)=>a+h.qty,0);
+ $('total').textContent=eur(v);
+ $('pl').innerHTML=holds.size?(cost?`<span>Gain <b>${esc(sg(worth-cost))} (${esc(pct(worth/cost-1))})</b></span>`:'')+(w7?`<span>Face à la moyenne 7 j <b>${esc(pct(v/w7-1))}</b></span>`:'')+`<span>${n} carte${n>1?'s':''}</span>`:'<span>Ajoute ta première carte pour lancer le suivi.</span>';
+ const L=[...holds].map(([id,h])=>({id,h,c:info(h),p:cur(h)})),s=$('psort').value,gn=x=>x.h.buy!=null&&x.p!=null?(x.p-x.h.buy)*x.h.qty:-1e9;
+ L.sort({val:(a,b)=>(b.p||0)*b.h.qty-(a.p||0)*a.h.qty,gain:(a,b)=>gn(b)-gn(a),name:(a,b)=>a.c.name.localeCompare(b.c.name),new:(a,b)=>(b.h.t||0)-(a.h.t||0)}[s]);
+ $('hold').innerHTML=L.length?L.map(x=>{const g=x.h.buy!=null&&x.p!=null&&x.h.buy>0?x.p/x.h.buy-1:null;return`<button class="row" data-h="${esc(x.id)}">${pic(+x.h.pid||x.id,x.c.name,x.c.e)}<span><b>${esc(x.c.name)}</b><small>${esc(LANG[x.h.lang]||x.h.lang)}${x.h.foil?' · foil':''} · ×${esc(x.h.qty)}<br>${esc(ename(x.c.e))}</small></span><span class="r n"><b>${esc(eur(x.p==null?null:x.p*x.h.qty))}</b><small class="${g==null?'':cl(g)}">${g==null?(x.h.manual!=null?'mon prix':'sans prix d’achat'):esc(pct(g))}</small></span></button>`}).join(''):mode==='wait'?'<p class="mut">Chargement de ta collection…</p>':mode==='err'?'<p>Ta collection n’a pas pu être chargée. Ferme puis rouvre la page.</p>':'<div class="empty"><p>Ta collection est vide. Cherche une carte et ajoute-la : elle rejoint ton portefeuille avec son prix.</p><a class="btn" href="#cartes">Chercher une carte</a></div>';
+ $('movers').innerHTML=[...cat.values()].filter(c=>ch(c)!=null&&P(c.id)[1]>=5&&Math.abs(ch(c))<3).sort((a,b)=>Math.abs(ch(b))-Math.abs(ch(a))).slice(0,6).map(crow).join('');
+ $('dcount').textContent=cat.size.toLocaleString('fr-FR')+' cartes';
+ $('ddate').textContent=loaded?'Prix Cardmarket du '+fd(pdate)+'. Mise à jour automatique chaque jour. '+Object.keys(imgs).length.toLocaleString('fr-FR')+' cartes ont leur illustration.':failed?'Les données ne sont pas encore prêtes. Si tu viens de créer le site, attends quelques minutes puis recharge.':'Chargement…';
+ chart()}
+const ch=c=>{const a=P(c.id);return a&&a[1]&&a[3]?a[1]/a[3]-1:null};
+function crow(c){const a=P(c.id),g=ch(c);return`<button class="row" data-c="${c.id}">${pic(c.id,c.name,c.e)}<span><b>${esc(c.name)}</b><small>${esc(ename(c.e)+ver(c))}</small></span><span class="r n"><b>${esc(eur(a&&a[1]))}</b><small class="${g==null?'':cl(g)}">${g==null?'':esc(pct(g))+' / 30 j'}</small></span></button>`}
+
+/* --- courbe --- */
+let pts=[];const hu=(a,f)=>a?(f&&a[1]>0?a[1]:a[0]):null;
+function series(){
+ const H=[...hist].reverse();
+ if(H.length>=2&&holds.size){const lim=new Date(Date.now()-days*864e5).toISOString().slice(0,10);
+  const out=H.map((x,i)=>{let t=0;for(const h of holds.values()){if(h.date&&h.date>x.date)continue;let p=h.manual;if(p==null){for(let j=i;j>=0&&p==null;j--)p=hu(H[j].p[h.pid],h.foil);if(p==null)for(let j=i+1;j<H.length&&p==null;j++)p=hu(H[j].p[h.pid],h.foil);if(p==null)p=cur(h)}t+=(p||0)*h.qty}return{l:fd(x.date),v:t,d:x.date}}).filter(x=>x.d>=lim);
+  if(out.length>=2)return{real:1,p:out}}
+ return{real:0,p:holds.size?[{l:'Moyenne 30 j',v:sum(h=>old(h,3))},{l:'Moyenne 7 j',v:sum(h=>old(h,2))},{l:'Tendance',v:sum(cur)}]:[]}}
+function chart(sel){
+ const s=$('chart'),W=s.clientWidth,Hh=200;s.style.height=holds.size?"200px":"70px";if(!W)return;const S=series();pts=S.p;$('per').hidden=hist.length<2||!holds.size;
+ $('chint').textContent=!holds.size?'La courbe se dessine dès que tu as des cartes.':S.real?'':'La courbe jour par jour commence avec les prochaines mises à jour. En attendant : repères Cardmarket sur 30 et 7 jours.';
+ s.setAttribute('viewBox',`0 0 ${W} ${holds.size?Hh:70}`);
+ if(!pts.length){s.innerHTML=`<path d="M0 40H${W}" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="4 7"/>`;return}
+ const vs=pts.map(p=>p.v),a=Math.min(...vs),b=Math.max(...vs),r=(b-a)||b||1,X=i=>10+i*(W-20)/(pts.length-1),Y=v=>160-(b===a?.5:(v-a)/r)*110,d=pts.map((p,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(p.v).toFixed(1)).join('');
+ const i=sel??pts.length-1,x=X(i),an=x<90?'start':x>W-90?'end':'middle',tx=an==='start'?4:an==='end'?W-4:x;
+ s.innerHTML=`<path d="${d}L${X(pts.length-1)} 176L10 176Z" fill="#fff" fill-opacity=".14"/><path d="${d}" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M${x} 40V176" stroke="#ffc933" stroke-opacity="${sel==null?0:.8}"/><circle cx="${x}" cy="${Y(pts[i].v)}" r="6" fill="#ffc933"/><text x="${tx}" y="20" text-anchor="${an}" fill="#fff" font-size="15" font-weight="700">${esc(eur(pts[i].v))}</text><text x="${tx}" y="196" text-anchor="${an}" fill="#fff" font-size="13">${esc(pts[i].l)}</text>`}
+const mv=e=>{if(pts.length<2)return;const b=$('chart').getBoundingClientRect();chart(Math.max(0,Math.min(pts.length-1,Math.round((e.clientX-b.left-10)/(b.width-20)*(pts.length-1)))))};
+$('chart').addEventListener('pointermove',mv);$('chart').addEventListener('pointerdown',mv);$('chart').addEventListener('pointerleave',()=>chart());
+const ro=new ResizeObserver(()=>chart());ro.observe($('chart'));
+$('per').onclick=e=>{const b=e.target.closest('button');if(!b)return;days=+b.dataset.d;for(const x of $('per').children)x.setAttribute('aria-pressed',x===b);chart()};
+$('psort').onchange=draw;
+
+/* --- cartes --- */
+function exps(){const v=$('fexp').value,c={};for(const x of cat.values())c[x.e]=(c[x.e]||0)+1;$('fexp').innerHTML='<option value="">Toutes extensions</option>'+Object.keys(c).sort((a,b)=>(EXP[b]?1:0)-(EXP[a]?1:0)||a-b).map(e=>`<option value="${esc(e)}">${esc(ename(+e))} (${c[e]})</option>`).join('');$('fexp').value=v;if($('fexp').selectedIndex<0)$('fexp').value=''}
+function cards(){
+ const q=norm($('q').value).split(' ').filter(Boolean),e=+$('fexp').value,s=$('csort').value,val=c=>{const a=P(c.id);return a&&a[1]||0};
+ let L=[...cat.values()].filter(c=>(!e||c.e===e)&&q.every(w=>c.k.includes(w)));
+ if(s==='up'||s==='dn')L=L.filter(c=>ch(c)!=null&&val(c)>=1);
+ L.sort(s==='name'?(a,b)=>a.k<b.k?-1:a.k>b.k?1:a.id-b.id:s==='up'?(a,b)=>ch(b)-ch(a):s==='dn'?(a,b)=>ch(a)-ch(b):(a,b)=>val(b)-val(a));
+ $('cnt').textContent=!loaded?(failed?'Les données ne sont pas encore prêtes. Recharge la page dans quelques minutes.':'Chargement des cartes…'):L.length?L.length.toLocaleString('fr-FR')+' carte'+(L.length>1?'s':''):'Aucune carte trouvée. Essaie le nom anglais.';
+ $('cards').innerHTML=L.slice(0,shown).map(crow).join('');$('more').hidden=L.length<=shown}
+$('q').oninput=()=>{shown=40;cards()};$('fexp').onchange=$('csort').onchange=()=>{shown=40;cards()};$('more').onclick=()=>{shown+=60;cards()};$('free').onclick=()=>sheet({pid:0,name:$('q').value});
+
+/* --- fiche --- */
+const num=v=>{v=String(v).replace(/\s/g,'').replace(',','.');return v===''||!isFinite(+v)||+v<0?null:+v};
+function sheet(o){
+ const h=o.hid?{...holds.get(o.hid)}:{pid:o.pid||0,lang:o.lang||mem(),foil:!!o.foil,qty:1,date:today(),name:o.name,...(o.d||{})},c=cat.get(+h.pid),a=c?P(c.id):null,nm=c?c.name:h.name||'',id=o.hid||'h'+Date.now().toString(36)+Math.random().toString(36).slice(2,7),key=c?c.id:id;let ph=null;
+ draft={hid:o.hid||'',pid:h.pid,h};
+ $('dlg').innerHTML=`<form class="dl" method="dialog"><div class="dh${src(key,1)?' ph':''}"><div id="pic">${pic(key,nm||'Carte',c?c.e:0,500)}</div><div><h2>${c?esc(nm):'Carte ajoutée à la main'}</h2><p class="mut">${c?esc(ename(c.e)+ver(c)+(imgs[c.id]&&imgs[c.id][1]&&!photos.has(String(c.id))?' · image d’une version proche':'')):'Pas de prix automatique : mets le tien.'}</p>${c?`<a style="color:var(--link);font-weight:600;display:inline-block;padding:8px 0" target="_blank" rel="noopener" href="https://www.cardmarket.com/fr/Riftbound/Products?idProduct=${c.id}">Voir sur Cardmarket</a>`:''}${idb?`<input class="vis" type="file" id="fp" accept="image/*"><label class="btn alt" for="fp" style="cursor:pointer;display:flex;width:max-content;max-width:100%;padding:8px 14px;margin-top:4px">${photos.has(String(key))?'Changer la photo':'Ajouter ma photo'}</label>`:''}</div></div>
+ ${c?`<div class="pr n"><div><span>Tendance</span><b>${esc(eur(a&&a[1]))}</b></div><div><span>À partir de</span><b>${esc(eur(a&&a[0]))}</b></div><div><span>Moy. 30 j</span><b>${esc(eur(a&&a[3]))}</b></div></div>`:''}
+ <div><p style="font-size:14px;font-weight:600;padding-bottom:6px">Langue de la carte</p><div class="lg" id="lg">${Object.entries(LANG).map(([k,v])=>`<button type="button" data-l="${k}" aria-pressed="${k===h.lang}">${v}</button>`).join('')}</div></div>
+ <div class="f">${c?'':`<label class="all">Nom de la carte<input id="fn" value="${esc(nm)}"></label>`}<label>Quantité<input id="fq" inputmode="numeric" value="${esc(h.qty)}"></label><label>Finition<select id="ff"><option value="">Normale</option><option value="1"${h.foil?' selected':''}>Foil</option></select></label><label>Prix d’achat (€)<input id="fb" inputmode="decimal" placeholder="Facultatif" value="${esc(h.buy??'')}"></label><label>Date d’achat<input id="fd" type="date" max="${today()}" value="${esc(h.date||'')}"></label><label class="all">Mon propre prix (€)<input id="fm" inputmode="decimal" placeholder="Vide = prix Cardmarket automatique" value="${esc(h.manual??'')}"></label></div>
+ <div class="act">${o.hid?'<button type="button" class="btn alt" id="del">Retirer</button>':'<button type="button" class="btn alt" id="can">Fermer</button>'}<button type="button" class="btn sun" id="ok">${o.hid?'Enregistrer':'Ajouter à ma collection'}</button></div></form>`;
+ if(!$('dlg').open)$('dlg').showModal();
+ const show=f=>{ph=f;const i=new Image;i.className='art';i.alt='Ma photo';i.src=URL.createObjectURL(f);$('pic').replaceChildren(i);$('pic').parentNode.classList.add('ph')};if($('fp'))$('fp').onchange=()=>{const f=$('fp').files[0];if(f)show(f)};
+ const read=()=>{h.name=c?c.name:$('fn').value.trim();h.qty=Math.max(1,Math.round(num($('fq').value)||1));h.foil=!!$('ff').value;h.buy=num($('fb').value);h.manual=num($('fm').value);h.date=$('fd').value||today();if(c)h.e=c.e};
+ $('dlg').oninput=read;
+ $('lg').onclick=e=>{const b=e.target.closest('button');if(!b)return;h.lang=b.dataset.l;for(const x of $('lg').children)x.setAttribute('aria-pressed',x===b)};
+ $('ok').onclick=()=>{if(mode==='wait'||mode==='err'){toast(mode==='wait'?'Ta collection charge encore, réessaie dans un instant.':'Collection non chargée : rouvre la page avant d’ajouter.');shut();return}read();if(!h.name){$('fn').focus();return}if(ph)setPhoto(key,ph);try{localStorage.setItem('rb-lang',h.lang)}catch(e){}
+  if(!o.hid){for(const[k,x]of holds)if(c&&+x.pid===c.id&&x.lang===h.lang&&!!x.foil===h.foil&&x.buy===h.buy&&x.manual===h.manual){shut();save(k,{...x,qty:x.qty+h.qty});toast(h.name+' : quantité mise à jour.');return}h.t=Date.now()}
+  shut();save(id,h);toast(o.hid?'Modifications enregistrées.':h.name+' ajoutée ('+LANG[h.lang].toLowerCase()+').')};
+ if($('del'))$('del').onclick=()=>{shut();drop(o.hid)};if($('can'))$('can').onclick=shut}
+const shut=()=>{$('dlg').close()};$('dlg').onclose=()=>{draft=null};$('dlg').onclick=e=>{if(e.target===$('dlg'))shut()};
+const mem=()=>{try{const l=localStorage.getItem('rb-lang');return LANG[l]?l:'FR'}catch(e){return'FR'}};
+document.addEventListener('click',e=>{const r=e.target.closest('[data-c],[data-h]');if(!r)return;r.dataset.h?sheet({hid:r.dataset.h}):sheet({pid:+r.dataset.c,lang:r.dataset.lang,foil:r.dataset.foil==='1'})});
+let tt;function toast(m,undo){const t=$('toast');t.textContent=m;if(undo){const b=document.createElement('button');b.textContent='Annuler';b.onclick=()=>{t.hidden=true;undo()};t.append(b)}t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,undo?8000:3500)}
+
+/* --- sauvegarde --- */
+const dump=()=>JSON.stringify({app:'riftbound',date:today(),holdings:[...holds]});
+$('bk').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([dump()],{type:'application/json'}));a.download='collection-riftbound.json';a.click();$('bm').textContent='Copie de '+holds.size+' ligne(s) prête. Les photos personnelles ne sont pas dedans.'};
+$('bc').onclick=async()=>{try{await navigator.clipboard.writeText(dump());$('bm').textContent='Copié. Colle-le dans une note pour le garder.'}catch(e){$('bm').textContent='Copie refusée. Utilise Télécharger.'}};
+$('rs').onchange=async()=>{const f=$('rs').files[0];$('rs').value='';if(!f)return;try{const j=JSON.parse(await f.text());if(j.app!=='riftbound'||!Array.isArray(j.holdings)||!j.holdings.every(x=>Array.isArray(x)&&typeof x[0]==='string'&&x[1]&&x[1].qty>0))throw 0;const before=new Map(holds);for(const[k,h]of j.holdings)holds.set(k,h);local();draw();$('bm').textContent=j.holdings.length+' ligne(s) restaurée(s).';toast('Collection restaurée.',()=>{holds=before;local();draw()})}catch(e){$('bm').textContent='Ce fichier n’est pas une sauvegarde de cette application.'}};
+
+/* --- navigation --- */
+const V=['portefeuille','cartes','donnees'];
+function route(){const v=V.includes(location.hash.slice(1))?location.hash.slice(1):V[0];for(const x of V)$('v-'+x).hidden=x!==v;document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0);if(v===V[0])chart()}
+addEventListener('hashchange',route);
+const start=()=>{exps();route();draw();cards();boot()};
+start();
+}</script>
+</body></html>
