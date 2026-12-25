@@ -25,10 +25,37 @@ const known = new Set(products.map(p => p.id)), guides = pg.priceGuides.filter(p
 await writeFile('data/catalog.txt', products.map(p => `${p.id}|${p.name}|${p.e}`).join('\n'));
 await writeFile('data/prices.txt', guides.map(p => [p.idProduct, v(p.low), v(p.trend), v(p.avg7), v(p.avg30), v(p['low-foil']), v(p['trend-foil'])].join(',')).join('\n'));
 
-// 2. Historique, un fichier par mois : { date: { id: [tendance, tendance foil, premier prix, premier prix foil] } }
+// 1 bis. Premier prix Near Mint (Cardmarket) via TCGGO. Offre gratuite : 100 requêtes par jour, on s'arrête à 85.
+let nm = { p: {} }; try { nm = JSON.parse(await readFile('data/nm.json', 'utf8')); } catch {}
+const KEY = process.env.RAPIDAPI_KEY?.trim(), now = new Date().toISOString().slice(0, 10), MAX = 85;
+if (KEY && nm.done !== now) {
+  const base = process.env.NM_BASE || 'https://riftbound-prices-api.p.rapidapi.com', head = { 'x-rapidapi-key': KEY, 'x-rapidapi-host': 'riftbound-prices-api.p.rapidapi.com' };
+  let used = nm.day === now ? nm.used : 0, path = nm.path || null, found = 0;
+  const val = p => p.trend || p.low || 0;
+  const ids = guides.filter(p => val(p) > 0).sort((a, b) => val(b) - val(a)).map(p => p.idProduct);
+  const call = async (pre, list) => { used++; const r = await fetch(`${base}${pre}/cards?cardmarket_ids=${list.join(',')}&per_page=20`, { headers: head, signal: AbortSignal.timeout(30000) }); return { s: r.status, j: r.ok ? await r.json().catch(() => null) : null }; };
+  try {
+    for (let i = 0; i < ids.length && used < MAX; i += 20) {
+      const list = ids.slice(i, i + 20); let r = null;
+      for (const pre of path != null ? [path] : ['', '/api/v1']) { r = await call(pre, list); if (r.s === 404) continue; path = pre; break; }
+      if (r.s === 401 || r.s === 403) throw new Error('clé refusée ou abonnement gratuit non activé (HTTP ' + r.s + ')');
+      if (r.s === 429) throw new Error('quota du jour atteint');
+      if (!Array.isArray(r.j?.data)) throw new Error('réponse inattendue (HTTP ' + r.s + ')');
+      const asked = new Set(list); let hit = 0;
+      for (const c of r.j.data) { const id = +c.cardmarket_id, cm = c.prices?.cardmarket; if (!asked.has(id)) continue; hit++; if ((cm?.currency || 'EUR') === 'EUR' && +cm?.lowest_near_mint > 0) { nm.p[id] = +cm.lowest_near_mint; found++; } else delete nm.p[id]; }
+      if (i === 0 && !hit) throw new Error('le filtre par carte ne répond pas comme prévu');
+      await wait(2200);
+    }
+    nm.done = now;
+    console.log(`${found} prix Near Mint, ${used} requêtes`);
+  } catch (e) { console.log(`::warning::Prix Near Mint : ${e.message}, ${found} reçus, ${used} requêtes`); }
+  Object.assign(nm, { day: now, used, path }); await writeFile('data/nm.json', JSON.stringify(nm));
+} else console.log(KEY ? 'Near Mint déjà à jour aujourd’hui' : 'Near Mint : pas de clé RAPIDAPI_KEY');
+
+// 2. Historique, un fichier par mois : { date: { id: [tendance, tendance foil, premier prix, premier prix foil, Near Mint] } }
 const date = day(pg.createdAt), hf = `data/h/${date.slice(0, 7)}.json`;
 let month = {}; try { month = JSON.parse(await readFile(hf, 'utf8')); } catch {}
-month[date] = Object.fromEntries(guides.map(p => [p.idProduct, [p.trend || 0, p['trend-foil'] || 0, p.low || 0, p['low-foil'] || 0]]).filter(([, a]) => a.some(x => x > 0)));
+month[date] = Object.fromEntries(guides.map(p => [p.idProduct, [p.trend || 0, p['trend-foil'] || 0, p.low || 0, p['low-foil'] || 0, nm.p[p.idProduct] || 0]]).filter(([, a]) => a.some(x => x > 0)));
 await writeFile(hf, JSON.stringify(month));
 
 // 3. Numéro exact des cartes, via OpenRift. data/lang.json : { id Cardmarket: { c: numéro } }

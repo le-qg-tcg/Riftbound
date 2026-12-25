@@ -19,6 +19,8 @@ jobs:
           node-version: 22
       - name: Cartes, prix et images
         run: node update.mjs
+        env:
+          RAPIDAPI_KEY: ${{ secrets.RAPIDAPI_KEY }}
       - name: Garder l'historique
         run: |
           git config user.name "github-actions[bot]"
