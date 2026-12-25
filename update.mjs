@@ -93,8 +93,8 @@ try {
   }
   // Avec le numéro exact, l'image est sûre.
   let exact = 0;
-  for (const p of products) { const c = lang[p.id]?.c; if (!c) continue; const f = byCode[c.toLowerCase().replace('/', '-')]; if (f) { img[p.id] = [f]; exact++; } }
-  console.log(exact + ' images exactes, exemples ' + Object.keys(byCode).filter(k => /[^a-z0-9-]|\d[a-z]/.test(k)).slice(0, 6));
+  for (const p of products) { const c = lang[p.id]?.c; if (!c) continue; const f = byCode[c.toLowerCase().replace(/-en$/, '').replace('/', '-')]; if (f) { img[p.id] = [f]; exact++; } }
+  console.log(exact + ' images exactes');
   if (Object.keys(img).length < 300) throw new Error('trop peu d’images reçues');
   await writeFile('data/images.json', JSON.stringify(img));
   console.log(Object.keys(img).length + ' images');
