@@ -7,16 +7,11 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  pages: write
-  id-token: write
 concurrency:
   group: site
 jobs:
   site:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -30,8 +25,10 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
           git diff --cached --quiet || (git commit -m "Prix du jour" && git push)
-      - name: Préparer le site
-        run: mkdir _site && cp -r index.html manifest.json icon.png data _site/
-      - uses: actions/upload-pages-artifact@v3
-      - id: deploy
-        uses: actions/deploy-pages@v4
+      - name: Mettre en ligne
+        # La branche gh-pages ne contient que le site généré : elle est refaite à chaque fois.
+        run: |
+          mkdir _site && cp -r index.html manifest.json icon.png data _site/ && touch _site/.nojekyll
+          git --work-tree=_site add -A -f .
+          commit=$(git commit-tree "$(git write-tree)" -m "Site en ligne")
+          git push --force origin "$commit:refs/heads/gh-pages"
