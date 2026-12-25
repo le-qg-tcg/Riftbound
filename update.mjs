@@ -25,10 +25,10 @@ const known = new Set(products.map(p => p.id)), guides = pg.priceGuides.filter(p
 await writeFile('data/catalog.txt', products.map(p => `${p.id}|${p.name}|${p.e}`).join('\n'));
 await writeFile('data/prices.txt', guides.map(p => [p.idProduct, v(p.low), v(p.trend), v(p.avg7), v(p.avg30), v(p['low-foil']), v(p['trend-foil'])].join(',')).join('\n'));
 
-// 2. Historique, un fichier par mois : { date: { id: [tendance, tendance foil] } }
+// 2. Historique, un fichier par mois : { date: { id: [tendance, tendance foil, premier prix, premier prix foil] } }
 const date = day(pg.createdAt), hf = `data/h/${date.slice(0, 7)}.json`;
 let month = {}; try { month = JSON.parse(await readFile(hf, 'utf8')); } catch {}
-month[date] = Object.fromEntries(guides.filter(p => p.trend != null).map(p => [p.idProduct, p['trend-foil'] > 0 ? [p.trend, p['trend-foil']] : [p.trend]]));
+month[date] = Object.fromEntries(guides.map(p => [p.idProduct, [p.trend || 0, p['trend-foil'] || 0, p.low || 0, p['low-foil'] || 0]]).filter(([, a]) => a.some(x => x > 0)));
 await writeFile(hf, JSON.stringify(month));
 
 // 3. Numéro exact des cartes, via OpenRift. data/lang.json : { id Cardmarket: { c: numéro } }

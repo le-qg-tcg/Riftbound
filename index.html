@@ -46,7 +46,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer}
   <p class="hint" id="chint"></p>
  </div></div>
  <div class="w sec"><div class="sh"><h2>Mes cartes</h2><select id="psort" aria-label="Trier mes cartes"><option value="val">Valeur</option><option value="gain">Gain</option><option value="name">Nom</option><option value="new">Ajout récent</option></select></div><div id="hold"></div></div>
- <div class="w sec"><div class="sh"><h2>Ce qui bouge sur Cardmarket</h2></div><p class="mut">Tendance du jour comparée à la moyenne des 30 derniers jours.</p><div id="movers"></div></div>
+ <div class="w sec"><div class="sh"><h2>Ce qui bouge sur Cardmarket</h2></div><p class="mut">Prix : première offre. Pourcentage : tendance du jour comparée à la moyenne sur 30 jours.</p><div id="movers"></div></div>
 </section>
 
 <style>
@@ -71,7 +71,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer}
  <h2>Cartes et prix</h2>
  <div class="st"><div><div class="big n" id="dcount"></div><p class="mut" id="ddate"></p></div>
  <div><h3 style="font-size:17px">Sauvegarder ma collection</h3><p class="mut">Ta collection est enregistrée sur cet appareil. Garde une copie, surtout avant de changer de téléphone.</p><div class="act" style="margin-top:10px"><button class="btn" id="bk">Télécharger</button><button class="btn alt" id="bc">Copier</button></div><input class="vis" type="file" id="rs" accept=".json,application/json,text/plain"><label class="btn alt" for="rs" style="cursor:pointer;width:100%;margin-top:10px">Restaurer une sauvegarde</label><p id="bm" aria-live="polite" style="padding-top:8px"></p></div>
- <div><h3 style="font-size:17px">D’où viennent les prix</h3><p class="mut">Tous les prix viennent de Cardmarket. Le prix utilisé est la « tendance ». Cardmarket ne publie pas de prix séparé par langue : pour une carte chinoise, regarde les offres chinoises avec « Voir sur Cardmarket » et mets ton propre prix sur la fiche.</p></div>
+ <div><h3 style="font-size:17px">D’où viennent les prix</h3><p class="mut">Tous les prix viennent de Cardmarket. Le prix utilisé est la première offre, dans n’importe quelle langue et n’importe quel état. S’il n’y a aucune offre, c’est la tendance. Les pourcentages comparent la tendance du jour à la moyenne sur 30 jours. Cardmarket ne publie pas de prix séparé par langue : pour une carte chinoise, regarde les offres chinoises avec « Voir sur Cardmarket » et mets ton propre prix sur la fiche.</p></div>
  <p class="mut">Projet de fan non officiel, sans lien avec Riot Games ni Cardmarket. Illustrations © Riot Games, affichées depuis son serveur, liste fournie par Riftcodex. Prix : Cardmarket. Numéros des cartes : <a href="https://openrift.app" target="_blank" rel="noopener" style="padding:0;display:inline">OpenRift</a>.</p></div>
 </div></section>
 </main>
@@ -113,11 +113,12 @@ function setPrice(rows,date){price=new Map;pdate=date;for(const l of rows.split(
 let imgs={},langs={};
 /* prix = [mini, tendance, moy7, moy30, mini foil, tendance foil, date] ; hist prend le dessus s'il est plus récent */
 const P=id=>price.get(+id)||null;
-const unit=(a,foil)=>a?(foil&&a[5]>0?a[5]:a[1]):null;
+/* Prix utilisé : la première offre Cardmarket ; à défaut, la tendance. */
+const unit=(a,foil)=>a?(foil?a[4]??a[5]??a[0]??a[1]:a[0]??a[1]):null;
 /* Tous les prix viennent de Cardmarket, qui ne les sépare pas par langue. */
 const auto=(id,foil)=>unit(P(id),foil),zh=l=>l==='ZH'||l==='ZT'||l==='KO';
 const cur=h=>h.manual!=null?h.manual:auto(h.pid,h.foil);
-const old=(h,i)=>{if(h.manual!=null)return h.manual;const a=P(h.pid);return a?(h.foil&&a[5]>0?a[5]:a[i]??a[1]):null};
+
 const info=h=>cat.get(+h.pid)||{name:h.name||'Carte',e:h.e||0};
 const num0=c=>langs[c.id]?.c?.replace(/-EN$/,'').replace(/^[A-Z]+-/,'');const ver=c=>{const n=num0(c);if(n)return' · '+n;const g=groups.get(c.k+'/'+c.e);return g&&g.length>1?' · version '+(g.indexOf(c.id)+1)+'/'+g.length:''};
 function art(name,e){let s=7;for(const c of name)s=(s*31+c.charCodeAt(0))>>>0;const F=['#c8372d','#2a8f63','#2f6fd0','#d9772b','#7a4bb0','#c9a227'],a=F[s%6],b=F[(s>>>5)%6===s%6?(s+2)%6:(s>>>5)%6],n=3+(s>>>8)%5,r=(s>>>3)%90;let g='';for(let i=0;i<n;i++)g+=`<path d="M22 24l${5+(s>>>i)%5} -15l-${3+(s>>>(i+4))%5} -3z" transform="rotate(${r+i*360/n} 22 24)"/>`;return`<svg class="art" viewBox="0 0 44 60" aria-hidden="true"><rect width="44" height="60" rx="4" fill="${a}"/><path d="M0 40L44 ${18+s%16}V60H0z" fill="${b}"/><g fill="#fff" fill-opacity=".9">${g}</g><circle cx="22" cy="24" r="3.4" fill="${a}"/><rect x="4" y="47" width="36" height="9" rx="2" fill="#fff"/><text x="22" y="54" text-anchor="middle" font-size="7" font-weight="700" fill="#12141c">${esc(name.replace(/[^A-Za-z0-9 ]/g,'').slice(0,8))}</text></svg>`}
@@ -145,7 +146,7 @@ async function boot(){
  try{const m=await get('data/meta.json',1),[c,p,i,g]=await Promise.all([get('data/catalog.txt'),get('data/prices.txt'),get('data/images.json',1).catch(()=>({})),get('data/lang.json',1).catch(()=>({}))]);
   imgs=i;langs=g;setCat(c,m.catalog);setPrice(p,m.prices);loaded=true;exps();draw();cards();
   const H=await Promise.all((m.months||[]).slice(-13).map(x=>get('data/h/'+x+'.json',1).catch(()=>({}))));
-  hist=H.flatMap(x=>Object.entries(x)).map(([date,p])=>({date,p})).sort((a,b)=>a.date<b.date?1:-1);chart();$('per').hidden=hist.length<2||!holds.size}
+  hist=H.flatMap(x=>Object.entries(x)).map(([date,p])=>({date,p})).sort((a,b)=>a.date<b.date?1:-1);draw();$('per').hidden=hist.length<2||!holds.size}
  catch(e){failed=true;draw();cards()}
 }
 let last=Date.now();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-last>36e5){last=Date.now();boot2()}});
@@ -153,10 +154,11 @@ const boot2=()=>get('data/meta.json',1).then(m=>{if(m.prices!==pdate&&!$('dlg').
 
 /* --- portefeuille --- */
 const sum=f=>{let t=0;for(const h of holds.values())t+=(f(h)||0)*h.qty;return t};
+const dayDiff=()=>{const S=series().p;if(S.length<2)return'';const a=S[S.length-2],b=S[S.length-1];return a.v?`<span>Depuis le ${esc(a.l.replace(/ \d{4}$/,''))} <b>${esc(sg(b.v-a.v))} (${esc(pct(b.v/a.v-1))})</b></span>`:''};
 function draw(){
- const v=sum(cur),cost=sum(h=>h.buy!=null&&cur(h)!=null?h.buy:0),worth=sum(h=>h.buy!=null?cur(h):0),w7=sum(h=>h.manual!=null?0:old(h,2)),v7=sum(h=>h.manual!=null?0:cur(h)),n=[...holds.values()].reduce((a,h)=>a+h.qty,0);
+ const v=sum(cur),cost=sum(h=>h.buy!=null&&cur(h)!=null?h.buy:0),worth=sum(h=>h.buy!=null?cur(h):0),n=[...holds.values()].reduce((a,h)=>a+h.qty,0);
  $('total').textContent=eur(v);
- $('pl').innerHTML=holds.size?(cost?`<span>Gain <b>${esc(sg(worth-cost))} (${esc(pct(worth/cost-1))})</b></span>`:'')+(w7?`<span>Face à la moyenne 7 j <b>${esc(pct(v7/w7-1))}</b></span>`:'')+`<span>${n} carte${n>1?'s':''}</span>`:'<span>Ajoute ta première carte pour lancer le suivi.</span>';
+ $('pl').innerHTML=holds.size?(cost?`<span>Gain <b>${esc(sg(worth-cost))} (${esc(pct(worth/cost-1))})</b></span>`:'')+dayDiff()+`<span>${n} carte${n>1?'s':''}</span>`:'<span>Ajoute ta première carte pour lancer le suivi.</span>';
  const L=[...holds].map(([id,h])=>({id,h,c:info(h),p:cur(h)})),s=$('psort').value,gn=x=>x.h.buy!=null&&x.p!=null?(x.p-x.h.buy)*x.h.qty:-1e9;
  L.sort({val:(a,b)=>(b.p||0)*b.h.qty-(a.p||0)*a.h.qty,gain:(a,b)=>gn(b)-gn(a),name:(a,b)=>a.c.name.localeCompare(b.c.name),new:(a,b)=>(b.h.t||0)-(a.h.t||0)}[s]);
  $('hold').innerHTML=L.length?L.map(x=>{const g=x.h.buy!=null&&x.p!=null&&x.h.buy>0?x.p/x.h.buy-1:null;return`<button class="row" data-h="${esc(x.id)}">${pic(+x.h.pid||x.id,x.c.name,x.c.e)}<span><b>${esc(x.c.name)}</b><small>${esc(LANG[x.h.lang]||x.h.lang)}${x.h.foil?' · foil':''} · ×${esc(x.h.qty)}<br>${esc(ename(x.c.e))}</small></span><span class="r n"><b>${esc(eur(x.p==null?null:x.p*x.h.qty))}</b><small class="${g==null?'':cl(g)}">${g==null?(x.h.manual!=null?'mon prix':x.p==null?'pas de prix trouvé':'sans prix d’achat'):esc(pct(g))}</small></span></button>`}).join(''):mode==='wait'?'<p class="mut">Chargement de ta collection…</p>':mode==='err'?'<p>Ta collection n’a pas pu être chargée. Ferme puis rouvre la page.</p>':'<div class="empty"><p>Ta collection est vide. Cherche une carte et ajoute-la : elle rejoint ton portefeuille avec son prix.</p><a class="btn" href="#cartes">Chercher une carte</a></div>';
@@ -165,20 +167,20 @@ function draw(){
  $('ddate').textContent=loaded?'Prix du '+fd(pdate)+'. Mise à jour automatique chaque jour. '+Object.keys(imgs).length.toLocaleString('fr-FR')+' cartes ont leur illustration.':failed?'Les données ne sont pas encore prêtes. Si tu viens de créer le site, attends quelques minutes puis recharge.':'Chargement…';
  chart()}
 const ch=c=>{const a=P(c.id);return a&&a[1]&&a[3]?a[1]/a[3]-1:null};
-function crow(c){const a=P(c.id),v=a&&a[1],g=ch(c);return`<button class="row" data-c="${c.id}">${pic(c.id,c.name,c.e)}<span><b>${esc(c.name)}</b><small>${esc(ename(c.e)+ver(c))}</small></span><span class="r n"><b>${esc(eur(v))}</b><small class="${g==null?'':cl(g)}">${g==null?'':esc(pct(g))+' / 30 j'}</small></span></button>`}
+function crow(c){const a=P(c.id),v=unit(a),g=ch(c);return`<button class="row" data-c="${c.id}">${pic(c.id,c.name,c.e)}<span><b>${esc(c.name)}</b><small>${esc(ename(c.e)+ver(c))}</small></span><span class="r n"><b>${esc(eur(v))}</b><small class="${g==null?'':cl(g)}">${g==null?'':esc(pct(g))+' / 30 j'}</small></span></button>`}
 
 /* --- courbe --- */
-let pts=[];const hu=(a,f)=>a?(f&&a[1]>0?a[1]:a[0]):null,hp=(x,h)=>hu(x.p[h.pid],h.foil);
+let pts=[];const hu=(a,f)=>a?(f?a[3]||a[1]||a[2]||a[0]:a[2]||a[0])||null:null,hp=(x,h)=>hu(x.p[h.pid],h.foil);
 function series(){
  const H=[...hist].reverse();
  if(H.length>=2&&holds.size){const lim=new Date(Date.now()-days*864e5).toISOString().slice(0,10);
   const out=H.map((x,i)=>{let t=0;for(const h of holds.values()){if(h.date&&h.date>x.date)continue;let p=h.manual;if(p==null){for(let j=i;j>=0&&p==null;j--)p=hp(H[j],h);if(p==null)for(let j=i+1;j<H.length&&p==null;j++)p=hp(H[j],h);if(p==null)p=cur(h)}t+=(p||0)*h.qty}return{l:fd(x.date),v:t,d:x.date}}).filter(x=>x.d>=lim);
   if(out.length>=2)return{real:1,p:out}}
- return{real:0,p:holds.size?[{l:'Moyenne 30 j',v:sum(h=>old(h,3))},{l:'Moyenne 7 j',v:sum(h=>old(h,2))},{l:'Tendance',v:sum(cur)}]:[]}}
+ return{real:0,p:[]}}
 function chart(sel){
- const s=$('chart'),W=s.clientWidth,Hh=200;s.style.height=holds.size?"200px":"70px";if(!W)return;const S=series();pts=S.p;$('per').hidden=hist.length<2||!holds.size;
- $('chint').textContent=!holds.size?'La courbe se dessine dès que tu as des cartes.':S.real?'':'La courbe jour par jour commence avec les prochaines mises à jour. En attendant : repères Cardmarket sur 30 et 7 jours.';
- s.setAttribute('viewBox',`0 0 ${W} ${holds.size?Hh:70}`);
+ const s=$('chart'),W=s.clientWidth,Hh=200;const S=series();s.style.height=S.p.length?"200px":"70px";if(!W)return;pts=S.p;$('per').hidden=hist.length<2||!holds.size;
+ $('chint').textContent=!holds.size?'La courbe se dessine dès que tu as des cartes.':S.real?'':'La courbe commence dès le deuxième jour de prix.';
+ s.setAttribute('viewBox',`0 0 ${W} ${S.p.length?Hh:70}`);
  if(!pts.length){s.innerHTML=`<path d="M0 40H${W}" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="4 7"/>`;return}
  const vs=pts.map(p=>p.v),a=Math.min(...vs),b=Math.max(...vs),r=(b-a)||b||1,X=i=>10+i*(W-20)/(pts.length-1),Y=v=>160-(b===a?.5:(v-a)/r)*110,d=pts.map((p,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(p.v).toFixed(1)).join('');
  const i=sel??pts.length-1,x=X(i),an=x<90?'start':x>W-90?'end':'middle',tx=an==='start'?4:an==='end'?W-4:x;
@@ -192,7 +194,7 @@ $('psort').onchange=draw;
 /* --- cartes --- */
 function exps(){const v=$('fexp').value,c={};for(const x of cat.values())c[x.e]=(c[x.e]||0)+1;$('fexp').innerHTML='<option value="">Toutes extensions</option>'+Object.keys(c).sort((a,b)=>(EXP[b]?1:0)-(EXP[a]?1:0)||a-b).map(e=>`<option value="${esc(e)}">${esc(ename(+e))} (${c[e]})</option>`).join('');$('fexp').value=v;if($('fexp').selectedIndex<0)$('fexp').value=''}
 function cards(){
- const q=norm($('q').value).split(' ').filter(Boolean),e=+$('fexp').value,s=$('csort').value,val=c=>(P(c.id)||[])[1]||0;
+ const q=norm($('q').value).split(' ').filter(Boolean),e=+$('fexp').value,s=$('csort').value,val=c=>unit(P(c.id))||0;
  let L=[...cat.values()].filter(c=>(!e||c.e===e)&&q.every(w=>(c.k+' '+norm(langs[c.id]?.c||'')).includes(w)));
  if(s==='up'||s==='dn')L=L.filter(c=>ch(c)!=null&&val(c)>=1);
  L.sort(s==='name'?(a,b)=>a.k<b.k?-1:a.k>b.k?1:a.id-b.id:s==='up'?(a,b)=>ch(b)-ch(a):s==='dn'?(a,b)=>ch(a)-ch(b):(a,b)=>val(b)-val(a));
@@ -213,7 +215,7 @@ function sheet(o){
  if(!$('dlg').open)$('dlg').showModal();
  const show=f=>{ph=f;const i=new Image;i.className='art';i.alt='Ma photo';i.src=URL.createObjectURL(f);$('pic').replaceChildren(i);$('pic').parentNode.classList.add('ph')};if($('fp'))$('fp').onchange=()=>{const f=$('fp').files[0];if(f)show(f)};
  const prices=()=>{if(!c)return;const v=auto(c.id,h.foil),T=(t,x)=>`<div><span>${t}</span><b>${esc(eur(x))}</b></div>`;
-  $('pb').innerHTML=`<div class="pr n">${T('Tendance',v)}${T('À partir de',a&&(h.foil&&a[4]?a[4]:a[0]))}${T('Moy. 30 j',a&&a[3])}</div><p class="mut" style="padding-top:8px">${v==null?'Cardmarket n’a pas de prix pour cette carte. Mets le tien plus bas.':zh(h.lang)?'Prix Cardmarket, toutes langues mélangées. Pour ta version, appuie sur « Voir sur Cardmarket » (filtré sur ta langue), puis note le prix plus bas dans « Mon propre prix ».':'Prix Cardmarket, toutes langues mélangées.'}</p>`;
+  $('pb').innerHTML=`<div class="pr n">${T('Premier prix',v)}${T('Tendance',a&&(h.foil&&a[5]?a[5]:a[1]))}${T('Moy. 30 j',a&&a[3])}</div><p class="mut" style="padding-top:8px">${v==null?'Cardmarket n’a pas de prix pour cette carte. Mets le tien plus bas.':zh(h.lang)?'Premier prix Cardmarket, toutes langues et tous états. Pour ta version, appuie sur « Voir sur Cardmarket » (filtré sur ta langue), puis note le prix plus bas dans « Mon propre prix ».':'Premier prix Cardmarket, toutes langues et tous états. C’est lui qui compte dans ton portefeuille.'}</p>`;
   const u=new URL($('cml').href);u.searchParams.set('language',{EN:1,FR:2,ZH:6,ZT:11,KO:10}[h.lang]);$('cml').href=u};prices();
  const read=()=>{h.name=c?c.name:$('fn').value.trim();h.qty=Math.max(1,Math.round(num($('fq').value)||1));h.foil=!!$('ff').value;h.buy=num($('fb').value);h.manual=num($('fm').value);h.date=$('fd').value||today();if(c)h.e=c.e};
  $('dlg').oninput=e=>{read();if(e.target.id==='ff')prices()};
