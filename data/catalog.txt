@@ -1,0 +1,1973 @@
+845712|Blazing Scorcher|6286
+845880|Brazen Buccaneer|6286
+845881|Chemtech Enforcer|6286
+845883|Cleave|6286
+845884|Disintegrate|6286
+845885|Flame Chompers|6286
+845886|Fury Rune|6286
+845887|Fury Rune|6286
+845888|Get Excited!|6286
+845889|Hextech Ray|6286
+845890|Legion Rearguard|6286
+845891|Magma Wurm|6286
+845892|Noxus Hopeful|6286
+845893|Pouty Poro|6286
+845894|Sky Splitter|6286
+847128|Captain Farron|6286
+847129|Dangerous Duo|6286
+847131|Iron Ballista|6286
+847133|Noxus Saboteur|6286
+847134|Raging Soul|6286
+847135|Scrapyard Champion|6286
+847136|Sun Disc|6286
+847137|Thermo Beam|6286
+847138|Unlicensed Armory|6286
+847139|Void Seeker|6286
+847140|Blind Fury|6286
+847141|Brynhir Thundersong|6286
+847142|Darius, Trifarian|6286
+847143|Darius, Trifarian|6286
+847144|Draven, Showboat|6286
+847145|Falling Star|6286
+847146|Jinx, Demolitionist|6286
+847147|Jinx, Demolitionist|6286
+847148|Raging Firebrand|6286
+847149|Ravenborn Tome|6286
+847150|Shakedown|6286
+847151|Tryndamere, Barbarian|6286
+847152|Vayne, Hunter|6286
+847153|Vi, Destructive|6286
+847154|Immortal Phoenix|6286
+847155|Kadregrin the Infernal|6286
+847156|Kai'Sa, Survivor|6286
+847157|Kai'Sa, Survivor|6286
+847158|Seal of Rage|6286
+847159|Volibear, Furious|6286
+847160|Volibear, Furious|6286
+847161|Calm Rune|6286
+847162|Calm Rune|6286
+847163|Charm|6286
+847164|Clockwork Keeper|6286
+847165|Defy|6286
+847166|En Garde|6286
+847167|Find Your Center|6286
+847168|Meditation|6286
+847169|Playful Phantom|6286
+847170|Rune Prison|6286
+847171|Solari Shieldbearer|6286
+847172|Stalwart Poro|6286
+847173|Stand United|6286
+847174|Sunlit Guardian|6286
+847175|Wielder of Water|6286
+847176|Adaptatron|6286
+847177|Block|6286
+847178|Discipline|6286
+847179|Eclipse Herald|6286
+847180|Mask of Foresight|6286
+847181|Poro Herder|6286
+847182|Reinforce|6286
+847183|Spirit's Refuge|6286
+847184|Wind Wall|6286
+847185|Wizened Elder|6286
+847186|Ahri, Alluring|6286
+847187|Ahri, Alluring|6286
+847188|Blitzcrank, Impassive|6286
+847189|Caitlyn, Patrolling|6286
+847190|Last Stand|6286
+847191|Mageseeker Warden|6286
+847192|Party Favors|6286
+847193|Solari Shrine|6286
+847194|Sona, Harmonious|6286
+847195|Taric, Protector|6286
+847196|Tasty Faefolk|6286
+847197|Yasuo, Remorseful|6286
+847198|Yasuo, Remorseful|6286
+847199|Zhonya's Hourglass|6286
+847200|Lee Sin, Ascetic|6286
+847201|Lee Sin, Ascetic|6286
+847202|Leona, Zealot|6286
+847203|Leona, Zealot|6286
+847204|Mystic Reversal|6286
+847205|Seal of Focus|6286
+847206|Whiteflame Protector|6286
+847207|Consult the Past|6286
+847208|Eager Apprentice|6286
+847209|Falling Comet|6286
+847210|Jeweled Colossus|6286
+847211|Lecturing Yordle|6286
+847212|Mega-Mech|6286
+847213|Mind Rune|6286
+847214|Mind Rune|6286
+847215|Orb of Regret|6286
+847216|Pit Crew|6286
+847217|Riptide Rex|6286
+847218|Smoke Screen|6286
+847219|Sprite Call|6286
+847220|Stupefy|6286
+847221|Watchful Sentry|6286
+847222|Blastcone Fae|6286
+847223|Energy Conduit|6286
+847224|Garbage Grabber|6286
+847225|Gemcraft Seer|6286
+847226|Mushroom Pouch|6286
+847227|Portal Rescue|6286
+847228|Ravenbloom Student|6286
+847229|Retreat|6286
+847230|Singularity|6286
+847231|Sprite Mother|6286
+847232|Ava Achiever|6286
+847233|Convergent Mutation|6286
+847234|Dr. Mundo, Expert|6286
+847235|Ekko, Recurrent|6286
+847244|Heimerdinger, Inventor|6286
+847246|Kai'Sa, Evolutionary|6286
+847250|Kai'Sa, Evolutionary|6286
+847252|Malzahar, Fanatic|6286
+847255|Progress Day|6286
+847256|Promising Future|6286
+847257|Thousand-Tailed Watcher|6286
+847258|Viktor, Innovator|6286
+847259|Viktor, Innovator|6286
+847262|Wraith of Echoes|6286
+847263|Ahri, Inquisitive|6286
+847265|Ahri, Inquisitive|6286
+847267|Seal of Insight|6286
+847268|Teemo, Strategist|6286
+847270|Teemo, Strategist|6286
+847271|Time Warp|6286
+847273|Unchecked Power|6286
+847274|Arena Bar|6286
+847276|Bilgewater Bully|6286
+847277|Body Rune|6286
+847279|Body Rune|6286
+847281|Cannon Barrage|6286
+847283|Challenge|6286
+847284|Confront|6286
+847286|Crackshot Corsair|6286
+847287|Dune Drake|6286
+847289|First Mate|6286
+847290|Flurry of Blades|6286
+847291|Mobilize|6286
+847292|Pakaa Cub|6286
+847293|Pit Rookie|6286
+847294|Stormclaw Ursine|6286
+847295|Catalyst of Aeons|6286
+847296|Cithria of Cloudfield|6286
+847297|Herald of Scales|6286
+847298|Kinkou Monk|6286
+847299|Mountain Drake|6286
+847300|Pirate's Haven|6286
+847301|Spoils of War|6286
+847302|Unyielding Spirit|6286
+847303|Wallop|6286
+847304|Wildclaw Shaman|6286
+847305|Anivia, Primal|6286
+847306|Carnivorous Snapvine|6286
+847307|Kraken Hunter|6286
+847308|Lee Sin, Centered|6286
+847310|Lee Sin, Centered|6286
+847311|Mistfall|6286
+847313|Overt Operation|6286
+847317|Primal Strength|6286
+847318|Qiyana, Victorious|6286
+847319|Sabotage|6286
+847320|Udyr, Wildman|6286
+847321|Volibear, Imposing|6286
+847322|Volibear, Imposing|6286
+847323|Warwick, Hunter|6286
+847324|Dazzling Aurora|6286
+847325|Deadbloom Predator|6286
+847326|Miss Fortune, Captain|6286
+847327|Miss Fortune, Captain|6286
+847328|Seal of Strength|6286
+847329|Sett, Brawler|6286
+847330|Sett, Brawler|6286
+847331|Cemetery Attendant|6286
+847332|Chaos Rune|6286
+847333|Chaos Rune|6286
+847334|Ember Monk|6286
+847335|Fight or Flight|6286
+847336|Gust|6286
+847337|Morbid Return|6286
+847338|Mystic Poro|6286
+847339|Rebuke|6286
+847340|Ride the Wind|6286
+847341|Sai Scout|6286
+847342|Shipyard Skulker|6286
+847343|Sneaky Deckhand|6286
+847344|Stealthy Pursuer|6286
+847345|Undercover Agent|6286
+847346|Acceptable Losses|6286
+847347|Fading Memories|6286
+847348|Pack of Wonders|6286
+847349|Scrapheap|6286
+847350|Stacked Deck|6286
+847351|The Syren|6286
+847352|Traveling Merchant|6286
+847353|Treasure Trove|6286
+847354|Whirlwind|6286
+847355|Zaunite Bouncer|6286
+847356|Kayn, Unleashed|6286
+847357|Kog'Maw, Caustic|6286
+847358|Maddened Marauder|6286
+847359|Mindsplitter|6286
+847360|Miss Fortune, Buccaneer|6286
+847361|Miss Fortune, Buccaneer|6286
+847362|Nocturne, Horrifying|6286
+847363|Rhasa the Sunderer|6286
+847364|Soulgorger|6286
+847365|Teemo, Scout|6286
+847366|Teemo, Scout|6286
+847367|The Harrowing|6286
+847368|Tideturner|6286
+847369|Twisted Fate, Gambler|6286
+847370|Invert Timelines|6286
+847371|Jinx, Rebel|6286
+847372|Jinx, Rebel|6286
+847373|Possession|6286
+847374|Seal of Discord|6286
+847375|Yasuo, Windrider|6286
+847376|Yasuo, Windrider|6286
+847377|Back to Back|6286
+847378|Call to Glory|6286
+847379|Cruel Patron|6286
+847380|Cull the Weak|6286
+847381|Daring Poro|6286
+847382|Faithful Manufactor|6286
+847383|Forge of the Future|6286
+847384|Hidden Blade|6286
+847385|Order Rune|6286
+847386|Order Rune|6286
+847387|Petty Officer|6286
+847388|Soaring Scout|6286
+847389|Trifarian Gloryseeker|6286
+847390|Vanguard Captain|6286
+847391|Vanguard Sergeant|6286
+847393|Facebreaker|6286
+847394|Imperial Decree|6286
+847396|Noxian Drummer|6286
+847397|Peak Guardian|6286
+847398|Salvage|6286
+847400|Solari Chief|6286
+847401|Spectral Matron|6286
+847402|Symbol of the Solari|6286
+847403|Vanguard Helm|6286
+847405|Vengeance|6286
+847407|Albus Ferros|6286
+847408|Commander Ledros|6286
+847409|Fiora, Victorious|6286
+847411|Grand Strategem|6286
+847412|Harnessed Dragon|6286
+847413|Karma, Channeler|6286
+847415|Karthus, Eternal|6286
+847416|King's Edict|6286
+847417|Leona, Determined|6286
+847418|Leona, Determined|6286
+847420|Machine Evangel|6286
+847421|Sett, Kingpin|6286
+847423|Sett, Kingpin|6286
+847424|Shen, Kinkou|6286
+847425|Baited Hook|6286
+847426|Darius, Executioner|6286
+847427|Darius, Executioner|6286
+847428|Divine Judgment|6286
+847435|Seal of Unity|6286
+847437|Viktor, Leader|6286
+847439|Viktor, Leader|6286
+847440|Kai'Sa, Daughter of the Void|6286
+847448|Icathian Rain|6286
+847449|Volibear, Relentless Storm|6286
+847450|Stormbringer|6286
+847451|Jinx, Loose Cannon|6286
+847452|Super Mega Death Rocket!|6286
+847453|Darius, Hand of Noxus|6286
+847454|Noxian Guillotine|6286
+847455|Ahri, Nine-Tailed Fox|6286
+847456|Fox-Fire|6286
+847457|Lee Sin, Blind Monk|6286
+847458|Dragon's Rage|6286
+847459|Yasuo, Unforgiven|6286
+847460|Last Breath|6286
+847461|Leona, Radiant Dawn|6286
+847462|Zenith Blade|6286
+847463|Teemo, Swift Scout|6286
+847464|Guerilla Warfare|6286
+847465|Viktor, Herald of the Arcane|6286
+847466|Siphon Power|6286
+847467|Miss Fortune, Bounty Hunter|6286
+847468|Bullet Time|6286
+847469|Sett, The Boss|6286
+847470|Showstopper|6286
+847471|Recruit|6286
+847472|Recruit|6286
+847473|Recruit|6286
+847474|Sprite|6286
+847475|Altar to Unity|6286
+847476|Aspirant's Climb|6286
+847477|Back-Alley Bar|6286
+847478|Bandle Tree|6286
+847479|Fortified Position|6286
+847480|Grove of the God-Willow|6286
+847481|Hallowed Tomb|6286
+847482|Monastery of Hirana|6286
+847483|Navori Fighting Pit|6286
+847484|Obelisk of Power|6286
+847485|Reaver's Row|6286
+847486|Reckoner's Arena|6286
+847487|Sigil of the Storm|6286
+847488|Startipped Peak|6286
+847489|Targon's Peak|6286
+847490|The Arena's Greatest|6286
+847491|The Candlelit Sanctum|6286
+847492|The Dreaming Tree|6286
+847493|The Grand Plaza|6286
+847494|Trifarian War Camp|6286
+847495|Vilemaw's Lair|6286
+847496|Void Gate|6286
+847497|Windswept Hillock|6286
+847498|Zaun Warrens|6286
+847499|Kai'Sa, Daughter of the Void|6286
+847500|Kai'Sa, Daughter of the Void|6286
+847501|Volibear, Relentless Storm|6286
+847502|Volibear, Relentless Storm|6286
+847503|Jinx, Loose Cannon|6286
+847504|Jinx, Loose Cannon|6286
+847505|Darius, Hand of Noxus|6286
+847506|Darius, Hand of Noxus|6286
+847507|Ahri, Nine-Tailed Fox|6286
+847508|Ahri, Nine-Tailed Fox|6286
+847509|Lee Sin, Blind Monk|6286
+847510|Lee Sin, Blind Monk|6286
+847511|Yasuo, Unforgiven|6286
+847512|Yasuo, Unforgiven|6286
+847513|Leona, Radiant Dawn|6286
+847514|Leona, Radiant Dawn|6286
+847515|Teemo, Swift Scout|6286
+847516|Teemo, Swift Scout|6286
+847517|Viktor, Herald of the Arcane|6286
+847518|Viktor, Herald of the Arcane|6286
+847519|Miss Fortune, Bounty Hunter|6286
+847520|Miss Fortune, Bounty Hunter|6286
+847521|Sett, The Boss|6286
+847522|Sett, The Boss|6286
+847523|Annie, Fiery|6289
+847524|Firestorm|6289
+847525|Incinerate|6289
+847526|Master Yi, Meditative|6289
+847527|Zephyr Sage|6289
+847528|Lux, Illuminated|6289
+847529|Garen, Rugged|6289
+847530|Gentlemen's Duel|6289
+847531|Master Yi, Honed|6289
+847532|Annie, Stubborn|6289
+847533|Flash|6289
+847534|Blast of Power|6289
+847535|Garen, Commander|6289
+847536|Lux, Crownguard|6289
+847537|Recruit the Vanguard|6289
+847538|Vanguard Attendant|6289
+847539|Annie, Dark Child|6289
+847540|Tibbers|6289
+847541|Master Yi, Wuju Bladesman|6289
+847542|Highlander|6289
+847543|Lux, Lady of Luminosity|6289
+847544|Final Spark|6289
+847545|Garen, Might of Demacia|6289
+847546|Decisive Strike|6289
+847547|Buff|6286
+850075|Teemo, Scout|6322
+850076|Ahri, Alluring|6322
+855678|Ahri, Nine-Tailed Fox|6322
+855679|Darius, Hand of Noxus|6322
+855680|Jinx, Loose Cannon|6322
+855681|Kai'Sa, Daughter of the Void|6322
+855682|Lee Sin, Blind Monk|6322
+855683|Leona, Radiant Dawn|6322
+855684|Miss Fortune, Bounty Hunter|6322
+855685|Sett, The Boss|6322
+855686|Teemo, Swift Scout|6322
+855689|Viktor, Herald of the Arcane|6322
+855690|Volibear, Relentless Storm|6322
+855693|Yasuo, Unforgiven|6322
+855694|Buff|6322
+856006|Viktor, Leader|6322
+856008|Jinx, Rebel|6322
+856009|Lee Sin, Ascetic|6322
+856098|Wielder of Water|6322
+856099|Void Seeker|6322
+856100|Vengeance|6322
+856101|Vanguard Captain|6322
+856102|Teemo, Scout|6322
+856103|Stormclaw Ursine|6322
+856104|Stealthy Pursuer|6322
+856105|Stalwart Poro|6322
+856106|Stacked Deck|6322
+856107|Riptide Rex|6322
+856108|Ravenbloom Student|6322
+856109|Pouty Poro|6322
+856110|Pakaa Cub|6322
+856111|Mystic Poro|6322
+856112|Discipline|6322
+856113|Daring Poro|6322
+856114|Consult the Past|6322
+856115|Challenge|6322
+856116|Blazing Scorcher|6322
+856117|Body Rune|6322
+856118|Calm Rune|6322
+856119|Chaos Rune|6322
+856120|Fury Rune|6322
+856121|Mind Rune|6322
+856122|Order Rune|6322
+858986|Heimerdinger, Inventor|6322
+858987|Vi, Destructive|6322
+858988|Caitlyn, Patrolling|6322
+858989|Warwick, Hunter|6322
+858990|Viktor, Leader|6322
+858991|Jinx, Rebel|6322
+861138|Tryndamere, Barbarian|6322
+861139|Blitzcrank, Impassive|6322
+862196|Miss Fortune, Buccaneer|6322
+862206|Heimerdinger, Inventor|6322
+862802|Teemo, Swift Scout|6322
+865381|Bandle Tree|6322
+865382|Aspirant's Climb|6322
+865383|The Grand Plaza|6322
+865775|Aspirant's Climb|6322
+866421|Altar to Unity|6322
+866422|Teemo, Scout|6480
+866723|Against the Odds|6399
+866724|Armed Assailant|6399
+866725|Blood Rush|6399
+866726|Bushwhack|6399
+866727|Detonate|6399
+866728|Eager Drakehound|6399
+866729|Gem Jammer|6399
+866730|Sentinel Adept|6399
+866731|Serrated Dirk|6399
+866732|Void Drone|6399
+866733|Angle Shot|6399
+866734|Battering Ram|6399
+866735|Blast Corps Cadet|6399
+866736|Minotaur Reckoner|6399
+866737|Perched Grimwyrm|6399
+866738|Recurve Bow|6399
+866739|Sudden Storm|6399
+866740|Void Hatchling|6399
+866741|Assembly Rig|6399
+866742|Draven, Vanquisher|6399
+866743|Draven, Vanquisher|6399
+866744|Ferrous Forerunner|6399
+866745|Long Sword|6399
+866746|Piercing Light|6399
+866747|Rell, Magnetic|6399
+866748|Rengar, Pouncing|6399
+866749|Rumble, Hotheaded|6399
+866750|Rumble, Hotheaded|6399
+866751|Dunebreaker|6399
+866752|Lucian, Gunslinger|6399
+866753|Lucian, Gunslinger|6399
+866754|Rek'Sai, Breacher|6399
+866755|Rek'Sai, Breacher|6399
+866756|Skyfall of Areion|6399
+866757|Desert's Call|6399
+866758|Disarming Rake|6399
+866759|Doran's Shield|6399
+866760|Feral Strength|6399
+866761|Guardian of the Passage|6399
+866762|Lonely Poro|6399
+866763|Navori Scout|6399
+866764|Ribbon Dancer|6399
+866765|Royal Entourage|6399
+866766|Thwonk!|6399
+866767|Apprentice Smith|6399
+866768|Brutalizer|6399
+866769|Emperor's Divide|6399
+866770|Legion Quartermaster|6399
+866771|Not So Fast|6399
+866772|Poro Snax|6399
+866773|Simian Ancestor|6399
+866774|Stellacorn Herder|6399
+866775|Aphelios, Exalted|6399
+866776|Azir, Ascendant|6399
+866777|Azir, Ascendant|6399
+866778|Guardian Angel|6399
+866779|Heart of Dark Ice|6399
+866780|Janna, Savior|6399
+866781|Jax, Unmatched|6399
+866782|Jax, Unmatched|6399
+866783|Needlessly Large Yordle|6399
+866784|Sterak's Gage|6399
+866785|Irelia, Fervent|6399
+866786|Irelia, Fervent|6399
+866787|Ornn, Blacksmith|6399
+866788|Ornn, Blacksmith|6399
+866789|Svellsongur|6399
+866790|Tianna Crownguard|6399
+866791|Aspiring Engineer|6399
+866792|Bubble Bot|6399
+866793|Chemtech Cask|6399
+866794|Cloth Armor|6399
+866795|Forecaster|6399
+866796|Frigid Touch|6399
+866797|Frostcoat Cub|6399
+866798|Gearhead|6399
+866799|Plundering Poro|6399
+866800|Wages of Pain|6399
+866801|Breakneck Mech|6399
+866802|Dropboarder|6399
+866803|Experimental Hexplate|6399
+866804|Pickpocket|6399
+866805|Prize of Progress|6399
+866806|Production Surge|6399
+866807|Rocket Barrage|6399
+866808|Temporal Portal|6399
+866809|Bard, Mercurial|6399
+866810|Bellows Breath|6399
+866811|Card Sharp|6399
+866812|Ezreal, Dashing|6399
+866813|Ezreal, Dashing|6399
+866814|Hextech Anomaly|6399
+866815|Jayce, Man of Progress|6399
+866816|Ornn, Forge God|6399
+866817|Ornn, Forge God|6399
+866818|World Atlas|6399
+866819|Premonition|6399
+866820|Renata Glasc, Mastermind|6399
+866821|Renata Glasc, Mastermind|6399
+866823|Rumble, Scrapper|6399
+866824|Rumble, Scrapper|6399
+866825|The Zero Drive|6399
+866826|Buhru Captain|6399
+866827|Combat Chef|6399
+866828|Dauntless Vanguard|6399
+866829|Direwing|6399
+866830|Doran's Blade|6399
+866831|Laurent Bladekeeper|6399
+866832|Punch First|6399
+866833|Sea Monkey|6399
+866834|Veteran Poro|6399
+866835|Yordle Explorer|6399
+866836|Fae Dragon|6399
+866837|Hexdrinker|6399
+866838|Jaull-Fish|6399
+866839|Petricite Monument|6399
+866840|Ruin Runner|6399
+866841|Show of Strength|6399
+866842|Strike Down|6399
+866843|Warmog's Armor|6399
+866844|Akshan, Mischievous|6399
+866845|Fiora, Peerless|6399
+866846|Fiora, Peerless|6399
+866847|Here to Help|6399
+866848|Kato the Arm|6399
+866849|Lucian, Merciless|6399
+866850|Lucian, Merciless|6399
+866851|Marching Orders|6399
+866852|Trinity Force|6399
+866853|Yone, Blademaster|6399
+866854|Ancient Henge|6399
+866855|Boneshiver|6399
+866856|Jax, Unrelenting|6399
+866857|Jax, Unrelenting|6399
+866858|Sivir, Ambitious|6399
+866859|Sivir, Ambitious|6399
+866860|Black Market Broker|6399
+866861|Called Shot|6399
+866862|Corrupt Enforcer|6399
+866863|Doran's Ring|6399
+866864|Fae Porter|6399
+866865|Loyal Pup|6399
+866866|Master Bingwen|6399
+866867|Overzealous Fan|6399
+866868|Temptation|6399
+866869|Treasure Hunter|6399
+866870|Ancient Warmonger|6399
+866871|Beast Below|6399
+866872|Boots of Swiftness|6399
+866873|Cull|6399
+866874|Factory Recall|6399
+866875|Hard Bargain|6399
+866876|Harpoon Squad|6399
+866877|Windsinger|6399
+866878|Edge of Night|6399
+866879|Fizz, Trickster|6399
+866880|Irelia, Graceful|6399
+866881|Irelia, Graceful|6399
+866882|Jae Medarda|6399
+866883|Sivir, Mercenary|6399
+866884|Sivir, Mercenary|6399
+866885|Spirit Wheel|6399
+866886|Switcheroo|6399
+866887|Vex, Cheerless|6399
+866888|Downwell|6399
+866889|Draven, Audacious|6399
+866890|Draven, Audacious|6399
+866891|Ezreal, Prodigy|6399
+866892|Ezreal, Prodigy|6399
+866893|Last Rites|6399
+866894|Bonds of Strength|6399
+866895|Eminent Benefactor|6399
+866896|Eye of the Herald|6399
+866897|Guards!|6399
+866898|Honest Broker|6399
+866899|Laurent Duelist|6399
+866900|Royal Guard|6399
+866901|Sandshifter|6399
+866902|Trusty Ramhound|6399
+866903|Zaun Punk|6399
+866904|B.F. Sword|6399
+866905|Blood Money|6399
+866906|Deathgrip|6399
+866907|Drag Under|6399
+866908|Glasc Mixologist|6399
+866909|Rally the Troops|6399
+866910|Unsung Hero|6399
+866911|Vanguard Armory|6399
+866912|Altar of Memories|6399
+866913|Rek'Sai, Swarm Queen|6399
+866914|Rek'Sai, Swarm Queen|6399
+866915|Renata Glasc, Industrialist|6399
+866916|Renata Glasc, Industrialist|6399
+866917|Sacred Shears|6399
+866918|Soraka, Wanderer|6399
+866919|Trove Golem|6399
+866920|Undertitan|6399
+866921|Xin Zhao, Vigilant|6399
+866922|Azir, Sovereign|6399
+866923|Azir, Sovereign|6399
+866924|Blade of the Ruined King|6399
+866925|Corina Veraza|6399
+866926|Fiora, Worthy|6399
+866927|Fiora, Worthy|6399
+866928|Rumble, Mechanized Menace|6399
+866929|Danger Zone|6399
+866930|Lucian, Purifier|6399
+866931|Relentless Pursuit|6399
+866932|Draven, Glorious Executioner|6399
+866933|Spinning Axe|6399
+866934|Rek'Sai, Void Burrower|6399
+866935|Void Rush|6399
+866936|Ornn, Fire Below the Mountain|6399
+866937|Forgefire Cape|6399
+866938|Rabadon's Deathcrown|6399
+866939|Shurelya's Requiem|6399
+866940|Jax, Grandmaster at Arms|6399
+866941|Counter Strike|6399
+866942|Irelia, Blade Dancer|6399
+866943|Defiant Dance|6399
+866944|Azir, Emperor of the Sands|6399
+866945|Arise!|6399
+866946|Ezreal, Prodigal Explorer|6399
+866947|Arcane Shift|6399
+866948|Renata Glasc, Chem-Baroness|6399
+866949|Hostile Takeover|6399
+866950|Sivir, Battle Mistress|6399
+866951|On the Hunt|6399
+866952|Fiora, Grand Duelist|6399
+866953|Riposte|6399
+866954|Emperor's Dais|6399
+866955|Forge of the Fluft|6399
+866956|Forgotten Monument|6399
+866957|Hall of Legends|6399
+866958|Marai Spire|6399
+866959|Minefield|6399
+866960|Ornn's Forge|6399
+866961|Power Nexus|6399
+866962|Ravenbloom Conservatory|6399
+866963|Rockfall Path|6399
+866964|Seat of Power|6399
+866965|Sunken Temple|6399
+866966|The Papertree|6399
+866967|Treasure Hoard|6399
+866968|Veiled Temple|6399
+866969|Seal of Rage|6399
+866970|Vayne, Hunter|6399
+866971|Aphelios, Exalted|6399
+866972|Irelia, Fervent|6399
+866973|Seal of Focus|6399
+866974|Ahri, Inquisitive|6399
+866975|Bard, Mercurial|6399
+866976|Seal of Insight|6399
+866977|Teemo, Strategist|6399
+866978|Seal of Strength|6399
+866979|Sett, Brawler|6399
+866980|Yone, Blademaster|6399
+866981|Seal of Discord|6399
+866982|Yasuo, Windrider|6399
+866983|Darius, Executioner|6399
+866984|Karma, Channeler|6399
+866985|Seal of Unity|6399
+866986|Soraka, Wanderer|6399
+866987|Rumble, Mechanized Menace|6399
+866988|Lucian, Purifier|6399
+866989|Draven, Glorious Executioner|6399
+866990|Rek'Sai, Void Burrower|6399
+866991|Ornn, Fire Below the Mountain|6399
+866992|Jax, Grandmaster at Arms|6399
+866993|Irelia, Blade Dancer|6399
+866994|Azir, Emperor of the Sands|6399
+866995|Ezreal, Prodigal Explorer|6399
+866996|Renata Glasc, Chem-Baroness|6399
+866997|Sivir, Battle Mistress|6399
+866998|Fiora, Grand Duelist|6399
+866999|Mech|6399
+867000|Sand Soldier|6399
+867001|Gold|6399
+867002|Vayne, Hunter|6399
+867003|Aphelios, Exalted|6399
+867004|Irelia, Fervent|6399
+867005|Ahri, Inquisitive|6399
+867006|Bard, Mercurial|6399
+867007|Teemo, Strategist|6399
+867008|Sett, Brawler|6399
+867009|Yone, Blademaster|6399
+867010|Yasuo, Windrider|6399
+867011|Darius, Executioner|6399
+867012|Karma, Channeler|6399
+867013|Soraka, Wanderer|6399
+867775|Recruit|6322
+871236|Volibear, Relentless Storm|6480
+871239|Jinx, Loose Cannon|6480
+871240|Yasuo, Unforgiven|6480
+871241|Viktor, Herald of the Arcane|6480
+871892|Yone, Blademaster|6483
+871893|Fury Rune|6399
+871894|Calm Rune|6399
+871895|Mind Rune|6399
+871896|Body Rune|6399
+871897|Chaos Rune|6399
+871898|Order Rune|6399
+872478|Fury Rune|6399
+872479|Calm Rune|6399
+872480|Mind Rune|6399
+872481|Body Rune|6399
+872482|Chaos Rune|6399
+872483|Order Rune|6399
+873230|Irelia, Blade Dancer|6483
+874096|Blade of the Ruined King|6483
+874097|Blade of the Ruined King|6483
+874098|Boneshiver|6483
+874107|Fury Rune|6483
+874108|Calm Rune|6483
+874109|Mind Rune|6483
+874110|Body Rune|6483
+874111|Chaos Rune|6483
+874112|Order Rune|6483
+874121|Annie, Fiery|6322
+874122|Master Yi, Meditative|6322
+874123|Lux, Illuminated|6322
+874124|Garen, Rugged|6322
+874125|Master Yi, Honed|6322
+874126|Annie, Stubborn|6322
+874127|Garen, Commander|6322
+874128|Lux, Crownguard|6322
+874129|Annie, Dark Child|6322
+874130|Tibbers|6322
+874131|Master Yi, Wuju Bladesman|6322
+874132|Highlander|6322
+874133|Lux, Lady of Luminosity|6322
+874134|Final Spark|6322
+874135|Garen, Might of Demacia|6322
+874136|Decisive Strike|6322
+874137|Gem Jammer|6483
+874138|Serrated Dirk|6483
+874139|Blast Corps Cadet|6483
+874140|Doran's Shield|6483
+874141|Navori Scout|6483
+874142|Stellacorn Herder|6483
+874143|Cloth Armor|6483
+874144|Frostcoat Cub|6483
+874145|Production Surge|6483
+874146|Doran's Blade|6483
+874147|Sea Monkey|6483
+874148|Fae Dragon|6483
+874149|Doran's Ring|6483
+874150|Treasure Hunter|6483
+874151|Harpoon Squad|6483
+874152|Eye of the Herald|6483
+874153|Laurent Duelist|6483
+874154|Unsung Hero|6483
+876871|Svellsongur|6483
+878268|World Atlas|6483
+878280|Edge of Night|6483
+878281|Edge of Night|6483
+878292|Long Sword|6483
+881164|Flash|6322
+883249|Guardian Angel|6483
+883250|Guardian Angel|6483
+883957|Arena Kingpin|6491
+883958|Inferna|6491
+883959|Mischievous Marai|6491
+883960|Prepared Neophyte|6491
+883961|Revna the Lorekeeper|6491
+883962|Sharkling|6491
+883963|Smite|6491
+883964|Towering Pairofant|6491
+883965|Upstage Comedy|6491
+883966|Vault Breaker|6491
+883967|Fresh Beans|6491
+883968|Lord Broadmane|6491
+883969|Lotus Trap|6491
+883970|Monster Harpoon|6491
+883971|Right of Conquest|6491
+883972|Scorchclaw|6491
+883973|Square Up|6491
+883974|Yeti Brawler|6491
+883975|Blighted Battleaxe|6491
+883976|Dancing Grenade|6491
+883977|Grim Apothecary|6491
+883978|Jhin, Murderous Artist|6491
+883980|Jhin, Murderous Artist|6491
+883981|Katarina, Reckless|6491
+883982|Rengar, Unseen|6491
+883983|Rengar, Unseen|6491
+883984|Undying Legion|6491
+883985|Xerath, Freed|6491
+883986|Inviolus Vox|6491
+883987|Pyke, Dockside Butcher|6491
+883988|Pyke, Dockside Butcher|6491
+883989|Red Brambleback|6491
+883990|Red Brambleback|6491
+883991|Vi, Hotheaded|6491
+883992|Vi, Hotheaded|6491
+883993|Combat Experience|6491
+883994|Double Trouble|6491
+883995|Frisky Hunter|6491
+883996|Herald of Spring|6491
+883997|Monch|6491
+883998|Mutated Mouser|6491
+883999|Shadow Watcher|6491
+884000|Skyward Strike|6491
+884001|Soul Sword|6491
+884002|Wuju Apprentice|6491
+884003|Allay, Eager Admirer|6491
+884004|Back Off|6491
+884005|Enthusiastic Promoter|6491
+884006|Flurry of Feathers|6491
+884007|Forgotten Signpost|6491
+884008|Friendship|6491
+884009|Mosstomper|6491
+884010|Trevor Snoozebottom|6491
+884011|Honeyfruit|6491
+884012|Iascylla|6491
+884013|Ivern, Nurturer|6491
+884014|Ivern, Nurturer|6491
+884015|Nami, Headstrong|6491
+884016|Scuttle Crab|6491
+884017|Tricksy Tentacles|6491
+884018|Vex, Mocking|6491
+884019|Vex, Mocking|6491
+884020|Yuumi, Magical Cat|6491
+884021|Alpha Wildclaw|6491
+884022|Lillia, Protector of Dreams|6491
+884023|Lillia, Protector of Dreams|6491
+884024|Master Yi, Unstoppable|6491
+884025|Master Yi, Unstoppable|6491
+884026|Vilemaw|6491
+884027|Vilemaw|6491
+884028|Downstage Dramatics|6491
+884029|Dramatic Visionary|6491
+884030|Eclipse|6491
+884031|Fate Weaver|6491
+884032|Icevale Archer|6491
+884033|Moonlight Affliction|6491
+884034|Ruined Rex|6491
+884035|Spectral Centaur|6491
+884036|Sprite Burst|6491
+884037|Turn to Dust|6491
+884038|Chakram Dancer|6491
+884039|Crescent Strike|6491
+884040|Deadly Flourish|6491
+884041|Frigid Jewel|6491
+884042|Gustwalker|6491
+884043|Petal Pixie|6491
+884044|Soul Shepherd|6491
+884045|Sprite Fountain|6491
+884046|Diana, Lunari|6491
+884047|Diana, Lunari|6491
+884048|Hwei, Brooding Painter|6491
+884049|Keeper of Masks|6491
+884050|Lillia Fae Fawn|6491
+884051|Lillia Fae Fawn|6491
+884052|Smoke and Mirrors|6491
+884053|Sprite Queen|6491
+884054|Sumpworks Map|6491
+884055|Zilean, Time Mage|6491
+884057|Blue Sentinel|6491
+884059|Blue Sentinel|6491
+884060|Gutter Palace|6491
+884063|Jhin, Meticulous Killer|6491
+884065|Jhin, Meticulous Killer|6491
+884066|Leblanc, Everywhere at Once|6491
+884067|Leblanc, Everywhere at Once|6491
+884068|Concentrate|6491
+884069|Demacian Diplomat|6491
+884070|Dragonsoul Sage|6491
+884071|Gemhand Hunter|6491
+884072|Grim Resolve|6491
+884073|Hunter's Machete|6491
+884074|Kinkou Initiate|6491
+884075|Targonian Visionary|6491
+884076|Towering Combatant|6491
+884077|Voracious Gromp|6491
+884078|Call to Battle|6491
+884079|Crowd Favorite|6491
+884080|Disposal Order|6491
+884081|Gentle Gemdragon|6491
+884082|Imposing Challenger|6491
+884083|Repulse|6491
+884084|Stare Down|6491
+884085|Wily Newtfish|6491
+884086|Blood Rose|6491
+884087|Clash of Giants|6491
+884088|Determined Sentry|6491
+884089|Irresistible Faefolk|6491
+884090|Master Yi, Tempered|6491
+884091|Master Yi, Tempered|6491
+884092|Nidalee, Cat Form|6491
+884093|Nilah, Joyful Ascetic|6491
+884094|Poppy, Paragon|6491
+884095|Poppy, Paragon|6491
+884096|Arachnoid Horror|6491
+884097|Elder Dragon|6491
+884098|Elder Dragon|6491
+884099|Kha'Zix, Evolving Hunter|6491
+884100|Kha'Zix, Evolving Hunter|6491
+884101|Rengar, Trophy Hunter|6491
+884102|Rengar, Trophy Hunter|6491
+884103|Bewitching Spirit|6491
+884104|Crescent Guardian|6491
+884105|Evershade Stalker|6491
+884106|Isolate|6491
+884107|Lunar Boon|6491
+884108|Megatusk|6491
+884109|Mister Root|6491
+884110|Star-Crossed|6491
+884111|Vicious Snapjaws|6491
+884112|Walking Roost|6491
+884113|Abandon|6491
+884114|Angler Beast|6491
+884115|Blast Cone|6491
+884116|Existential Dread|6491
+884117|Insightful Investigator|6491
+884118|Scryer's Bloom|6491
+884119|Sinister Poro|6491
+884120|The List|6491
+884121|Bone Skewer|6491
+884122|Conscription|6491
+884123|Evelynn, Entrancing|6491
+884124|Heedless Resurrection|6491
+884125|Kha'Zix, Mutating Horror|6491
+884126|Kha'Zix, Mutating Horror|6491
+884127|Maduli the Gatekeeper|6491
+884128|Pyke, Returned|6491
+884129|Pyke, Returned|6491
+884130|Syndra, Transcendent|6491
+884131|Baron Nashor|6491
+884132|Baron Nashor|6491
+884133|Cursed Sarcophagus|6491
+884134|Diana, No Longer Human|6491
+884135|Diana, No Longer Human|6491
+884136|Vex, Apathetic|6491
+884137|Vex, Apathetic|6491
+884138|Bandle Soldier|6491
+884139|Black Rose Dignitary|6491
+884140|Carrion Dredger|6491
+884141|Crimson Pigeons|6491
+884142|Heroic Charge|6491
+884143|Loyal Poro|6491
+884144|Scrutinizing Sergeant|6491
+884145|Shepherd's Heirloom|6491
+884146|Soul Harvest|6491
+884147|Ultrasoft Poro|6491
+884148|Divining Shells|6491
+884149|Enthralling Protector|6491
+884150|Mageseeker Investigator|6491
+884151|Safety Inspector|6491
+884152|Shadow's Call|6491
+884153|Stalking Wolf|6491
+884154|Starhound|6491
+884155|Undying Loyalty|6491
+884156|Ashe, Focused|6491
+884157|Atakhan|6491
+884158|Galio, Indefatigable|6491
+884159|Leblanc, Fragmented|6491
+884160|Leblanc, Fragmented|6491
+884161|Sacrifice|6491
+884162|Shard of Undoing|6491
+884163|Tactical Retreat|6491
+884164|Vi, Peacekeeper|6491
+884165|Vi, Peacekeeper|6491
+884166|Ivern, Friend to All|6491
+884167|Ivern, Friend to All|6491
+884168|Poppy, Defender of the Meek|6491
+884169|Poppy, Defender of the Meek|6491
+884170|Rift Herald|6491
+884171|Rift Herald|6491
+884172|The Ruination|6491
+884173|Jhin, Virtuoso|6491
+884174|Curtain Call|6491
+884175|Rengar, Pridestalker|6491
+884176|Thrill of the Hunt|6491
+884177|Pyke, Bloodharbor Ripper|6491
+884178|Death from Below|6491
+884179|Vi, Piltover Enforcer|6491
+884180|Hextech Gauntlets|6491
+884181|Lillia, Bashful Bloom|6491
+884182|Lilting Lullaby|6491
+884183|Master Yi, Wuju Master|6491
+884184|Alpha Strike|6491
+884185|Vex, Gloomist|6491
+884186|Shadow|6491
+884187|Ivern, Green Father|6491
+884188|Daisy!|6491
+884189|Diana, Scorn of the Moon|6491
+884190|Moonfall|6491
+884191|Leblanc, Deceiver|6491
+884192|Mirror Image|6491
+884193|Kha'Zix, Voidreaver|6491
+884194|Void Assault|6491
+884195|Poppy, Keeper of the Hammer|6491
+884196|Keeper's Verdict|6491
+884197|Abandoned Hall|6491
+884198|Altar of Blood|6491
+884199|Amateur Recital|6491
+884200|Black Flame Altar|6491
+884201|Dusk Rose Lab|6491
+884202|Forbidding Waste|6491
+884203|Forgotten Library|6491
+884204|Frozen Fortress|6491
+884205|Gardens of Becoming|6491
+884206|Ripper's Bay|6491
+884207|Star Spring|6491
+884208|The Academy|6491
+884209|Trapping Grounds|6491
+884210|Valley of Idols|6491
+884211|Vaults of Helia|6491
+884212|Pouty Poro|6491
+884213|Lonely Poro|6491
+884214|Plundering Poro|6491
+884215|Veteran Poro|6491
+884216|Mystic Poro|6491
+884217|Daring Poro|6491
+884218|Jhin, Virtuoso|6491
+884219|Rengar, Pridestalker|6491
+884220|Pyke, Bloodharbor Ripper|6491
+884221|Vi, Piltover Enforcer|6491
+884222|Lillia, Bashful Bloom|6491
+884223|Master Yi, Wuju Master|6491
+884224|Master Yi, Wuju Master|6491
+884225|Vex, Gloomist|6491
+884226|Vex, Gloomist|6491
+884227|Ivern, Green Father|6491
+884228|Ivern, Green Father|6491
+884229|Diana, Scorn of the Moon|6491
+884230|Diana, Scorn of the Moon|6491
+884231|Leblanc, Deceiver|6491
+884232|Leblanc, Deceiver|6491
+884233|Kha'Zix, Voidreaver|6491
+884234|Kha'Zix, Voidreaver|6491
+884235|Poppy, Keeper of the Hammer|6491
+884236|Poppy, Keeper of the Hammer|6491
+884237|Baron Nashor|6491
+885238|Fury Rune|6491
+885239|Calm Rune|6491
+885240|Mind Rune|6491
+885241|Body Rune|6491
+885242|Chaos Rune|6491
+885243|Order Rune|6491
+885250|Upstage Comedy|6567
+885253|Arena Kingpin|6567
+885255|Scorchclaw|6567
+885257|Soul Sword|6567
+885260|Mutated Mouser|6567
+885265|Mosstomper|6567
+885272|Downstage Dramatics|6567
+885277|Icevale Archer|6567
+885280|Gustwalker|6567
+885281|Dragonsoul Sage|6567
+885284|Voracious Gromp|6567
+885288|Stare Down|6567
+885289|Lunar Boon|6567
+885290|Mister Root|6567
+885291|Sinister Poro|6567
+885292|Ultrasoft Poro|6567
+885294|Loyal Poro|6567
+885296|Undying Loyalty|6567
+885515|Ashe, Focused|6567
+885568|Vi, Piltover Enforcer|6491
+885569|Lillia, Bashful Bloom|6491
+885570|Rengar, Pridestalker|6491
+885571|Pyke, Bloodharbor Ripper|6491
+885572|Jhin, Virtuoso|6491
+886236|Gold|6491
+886237|Sprite|6491
+886238|Bird|6491
+886239|Reflection|6491
+886240|Brush|6491
+886241|XP Tracker|6491
+886609|Baron Pit|6491
+888291|Lee Sin, Centered|6322
+888470|Fury Rune|6491
+888471|Calm Rune|6491
+888472|Mind Rune|6491
+888473|Body Rune|6491
+888474|Chaos Rune|6491
+888475|Order Rune|6491
+888482|Brush // Bird|6567
+890058|Rengar, Trophy Hunter|6567
+890059|Rengar, Trophy Hunter|6567
+890060|Yuumi, Magical Cat|6567
+890061|Zilean, Time Mage|6567
+890062|Lillia, Protector of Dreams|6567
+890063|Lillia, Protector of Dreams|6567
+890065|Poppy, Defender of the Meek|6567
+890066|Poppy, Defender of the Meek|6567
+890067|Poppy, Defender of the Meek|6567
+891137|Rengar, Pouncing|6483
+891138|Gold|6483
+891436|Fury Rune|6567
+891437|Calm Rune|6567
+891438|Mind Rune|6567
+891439|Body Rune|6567
+891440|Chaos Rune|6567
+891441|Order Rune|6567
+891913|Lillia Fae Fawn|6567
+895478|Blue Sentinel|6567
+897168|Riven, Shattered|6588
+897877|Baccai Sandspinner|6587
+897881|Kai'Sa, Survivor|6587
+897884|Sona, Harmonious|6587
+897888|Ahri, Inquisitive|6587
+897893|Sett, Brawler|6587
+897894|Ezreal, Prodigy|6587
+897895|Lux, Crownguard|6587
+897902|Blade Twirler|6587
+897910|Brittle Steel|6587
+897918|Dune Surfer|6587
+897925|Forsaken Baccai|6587
+897930|Oasis Raider|6587
+897940|Punching Poro|6587
+897943|Ruthless Strike|6587
+897944|Baccai Reaper|6587
+897945|Consuming Curse|6587
+897946|Pendulum Blade|6587
+897947|Perfect Execution|6587
+897948|Shadow Assassin|6587
+897949|Shadow Fiend|6587
+897950|Decree of Rage|6587
+897951|Eclipse Dragon|6587
+897952|Morgana, Vindictive|6587
+897953|Rage Amplifier|6587
+897954|Renekton, Rage Fueled|6587
+897955|Renekton, Rage Fueled|6587
+897956|Twilight Reveler|6587
+897957|Akali, Deadly Weapon|6587
+897958|Akali, Deadly Weapon|6587
+897959|Endless Riches|6587
+897960|Zed, From the Shadows|6587
+897961|Zed, From the Shadows|6587
+897962|Affectionate Poro|6587
+897963|Esteemed Hierophant|6587
+897964|Field Musicians|6587
+897965|Hand Hammer|6587
+897966|Mournful Witness|6587
+897967|Ol' Poro|6587
+897968|Serene Ascetic|6587
+897969|Twilight Shroud|6587
+897970|Frostcoat Mother|6587
+897971|Pakaa Protector|6587
+897972|Resonating Strike|6587
+897973|Sanction|6587
+897974|Sandstone Chimera|6587
+897975|Tomb-Raider Barbara|6587
+897976|Akali, Silent|6587
+897977|Akali, Silent|6587
+897978|Crumbling Sands|6587
+897979|Decree of Focus|6587
+897980|Riven, Shattered|6587
+897981|Shen, Scourge of Shadows|6587
+897982|Shen, Scourge of Shadows|6587
+897983|Steel Paws|6587
+897984|Astral Heron|6587
+897985|Helm of Suppression|6587
+897986|Nasus, Ascended|6587
+897987|Nasus, Ascended|6587
+897988|Apprentice Mage|6587
+897989|Cloud Drake|6587
+897990|Dredge Up|6587
+897991|Grumpy Rockbear|6587
+897992|Iterative Design|6587
+897993|Mesmerize|6587
+897994|Otterpus|6587
+897995|Questionable Tome|6587
+897996|Applied Researchers|6587
+897997|Clairvoyance|6587
+897998|Covert Informant|6587
+897999|Patched Porobot|6587
+898000|Shock Blast|6587
+898001|Sky Cruiser|6587
+898002|Decree of Insight|6587
+898003|Hextech Formula|6587
+898004|Nasus, Guardian of Knowledge|6587
+898005|Nasus, Guardian of Knowledge|6587
+898006|Plaza Guardian|6587
+898007|Swain, Visionary|6587
+898008|Temporal Breach|6587
+898009|Bottled Constellation|6587
+898010|Jayce, Brilliant Inventor|6587
+898011|Jayce, Brilliant Inventor|6587
+898012|Mel, Newly Awakened|6587
+898013|Mel, Newly Awakened|6587
+898014|Brutal Hunter|6587
+898015|Fretful Feline|6587
+898016|Guttural Roar|6587
+898017|Jagged Cutlass|6587
+898018|Legion Marauder|6587
+898019|Platewyrm Egg|6587
+898020|Repair Specialist|6587
+898021|Tools of Empire|6587
+898022|Baccai Witherclaw|6587
+898023|Dame the Despoiler|6587
+898024|Noxian Demolitionist|6587
+898025|Onslaught|6587
+898026|Profiteer|6587
+898027|Rampage|6587
+898028|Ambessa, The Wolf|6587
+898029|Ambessa, The Wolf|6587
+898030|Decree of Strength|6587
+898031|Gangplank, Naval|6587
+898032|Hextech Disc|6587
+898033|Jayce, Hammer in Hand|6587
+898034|Jayce, Hammer in Hand|6587
+898035|Wild Claw|6587
+898036|Cataclysmic Duel|6587
+898037|Corrupted Dragon|6587
+898038|Renekton, Brute|6587
+898039|Renekton, Brute|6587
+898040|Kinkou Lifeblade|6587
+898041|Mask Mother|6587
+898042|Shadow Order Disciple|6587
+898043|Shadowblade Lurker|6587
+898044|Spiderling|6587
+898045|Stargazer|6587
+898046|Tornado Warrior|6587
+898047|Up from the Deep|6587
+898048|Gust Monk|6587
+898049|Ravenbloom Prefect|6587
+898050|Shadows of the Past|6587
+898051|Tail-Cloaked Matriarch|6587
+898052|Twilight Step|6587
+898053|Wind and Ghosts|6587
+898054|Decree of Discord|6587
+898055|Forgotten Relic|6587
+898056|Illaoi, Prophet of the Great Kraken|6587
+898057|Mel, Defiant Soul|6587
+898058|Mel, Defiant Soul|6587
+898059|Minah Swiftfoot|6587
+898060|Zed, Without a Sound|6587
+898061|Zed, Without a Sound|6587
+898062|Kennen, Storm of Shuriken|6587
+898063|Kennen, Storm of Shuriken|6587
+898064|Kharox|6587
+898065|Ocean Drake|6587
+898066|Dragon Form|6587
+898067|Disciple of Shen|6587
+898068|Horns of the Dragon|6587
+898069|Keeper of Law|6587
+898070|Masa, Crashing Thunder|6587
+898071|Reluctant Leader|6587
+898072|Solari Sunhawk|6587
+898073|Soulspinner|6587
+898074|Escaped Grayback|6587
+898075|Hungry Wolf|6587
+898076|Ki Barrier|6587
+898077|Lacerate|6587
+898078|Noxian Emissary|6587
+898079|Sacred Protector|6587
+898080|Aurok General|6587
+898081|Decree of Unity|6587
+898082|Fallen Feline|6587
+898083|Glowstone|6587
+898084|Kayle, Justified|6587
+898086|Kennen, Keeper of Balance|6587
+898087|Kennen, Keeper of Balance|6587
+898088|Ambessa, Respected and Feared|6587
+898089|Ambessa, Respected and Feared|6587
+898090|Shady Spectacles|6587
+898091|Shen, Leader of the Kinkou Order|6587
+898092|Shen, Leader of the Kinkou Order|6587
+898093|Akali, Rogue Assassin|6587
+898094|Shuriken Flip|6587
+898095|Renekton, Butcher of the Sands|6587
+898096|Dominus|6587
+898097|Zed, Master of Shadows|6587
+898098|Death Mark|6587
+898099|Nasus, Curator of the Sands|6587
+898100|Siphoning Strike|6587
+898101|Shen, Eye of Twilight|6587
+898102|Shadow Dash|6587
+898103|Jayce, Defender of Tomorrow|6587
+898104|Acceleration Gate|6587
+898105|Mel, Soul's Reflection|6587
+898106|Rebuttal|6587
+898107|Ambessa, Matriarch of War|6587
+898108|Public Execution|6587
+898109|Kennen, Heart of the Tempest|6587
+898110|Lightning Rush|6587
+898111|Dragon Roost|6587
+898112|Heisho, Shell of the World|6587
+898113|Kinkou Temple|6587
+898114|Mystic Vortex|6587
+898115|Piltovan Forge|6587
+898116|Protective Sands|6587
+898117|Risen Altar|6587
+898118|Sandswept Tomb|6587
+898119|Shadow Temple|6587
+898120|Threshold of the Gray|6587
+898121|Vi, Destructive|6587
+898122|Jinx, Demolitionist|6587
+898123|Zed, From the Shadows|6587
+898124|Shen, Scourge of Shadows|6587
+898125|Riven, Shattered|6587
+898126|Draven, Showboat|6587
+898127|Swain, Visionary|6587
+898128|Irelia, Fervent|6587
+898129|Jayce, Man of Progress|6587
+898130|Viktor, Innovator|6587
+898131|Renekton, Brute|6587
+898132|Nasus, Guardian of Knowledge|6587
+898133|Rengar, Trophy Hunter|6587
+898134|Kha'Zix, Evolving Hunter|6587
+898135|Gangplank, Naval|6587
+898136|Illaoi, Prophet of the Great Kraken|6587
+898137|Diana, No Longer Human|6587
+898138|Leona, Determined|6587
+898139|Ambessa, Respected and Feared|6587
+898140|Mel, Defiant Soul|6587
+898141|Akali, Rogue Assassin|6587
+898142|Renekton, Butcher of the Sands|6587
+898143|Zed, Master of Shadows|6587
+898144|Nasus, Curator of the Sands|6587
+898145|Shen, Eye of Twilight|6587
+898146|Jayce, Defender of Tomorrow|6587
+898147|Mel, Soul's Reflection|6587
+898148|Ambessa, Matriarch of War|6587
+898149|Kennen, Heart of the Tempest|6587
+898150|Empowered|6587
+898151|Recruit|6587
+898152|Shadow Clone|6587
+898153|Tentacle|6587
+898154|Fury Rune|6587
+898155|Calm Rune|6587
+898156|Mind Rune|6587
+898157|Body Rune|6587
+898158|Chaos Rune|6587
+898159|Order Rune|6587
+898160|Shadow Clone // Tentacle|6588
+898161|Akali, Rogue Assassin|6587
+898162|Renekton, Butcher of the Sands|6587
+898163|Zed, Master of Shadows|6587
+898164|Nasus, Curator of the Sands|6587
+898165|Shen, Eye of Twilight|6587
+898166|Jayce, Defender of Tomorrow|6587
+898167|Mel, Soul's Reflection|6587
+898168|Ambessa, Matriarch of War|6587
+898169|Kennen, Heart of the Tempest|6587
+898170|Riven, Shattered|6588
+898174|Kayle, Justified|6587
+898175|Morgana, Vindictive|6587
+898178|Fury Rune|6587
+898180|Calm Rune|6587
+898181|Mind Rune|6587
+898182|Body Rune|6587
+898183|Chaos Rune|6587
+898184|Order Rune|6587
+898187|Fury Rune|6588
+898188|Calm Rune|6588
+898189|Mind Rune|6588
+898190|Body Rune|6588
+898191|Chaos Rune|6588
+898192|Order Rune|6588
+898193|Grumpy Rockbear|6588
+898194|Tomb-Raider Barbara|6588
+898195|Gust Monk|6588
+898196|Ol' Poro|6588
+898197|Hungry Wolf|6588
+898198|Patched Porobot|6588
+898199|Fretful Feline|6588
+898201|Profiteer|6588
+898202|Horns of the Dragon|6588
+898203|Dune Surfer|6588
+898204|Repair Specialist|6588
+898205|Blade Twirler|6588
+898206|Cloud Drake|6588
+898207|Shadow Assassin|6588
+898208|Field Musicians|6588
+898209|Tornado Warrior|6588
+898210|Spiderling|6588
+898211|Mel, Newly Awakened|6588
+899230|Mech|6587
+900389|Lillia, Bashful Bloom|6681
+900390|Ivern, Green Father|6681
+900391|Ultrasoft Poro|6681
+900392|Bird // Gold|6681
+900393|Bird // Sprite|6681
+900394|Brush // Bird|6681
+900395|Brush // Gold|6681
+900396|Sprite // Bird|6681
+900480|Jinx, Demolitionist|6322
+900504|Yasuo, Remorseful|6322
+901254|Soulspinner|6588
+903066|Jayce, Brilliant Inventor|6588
+903067|Jayce, Brilliant Inventor|6588
+903174|Jayce, Man of Progress|6483
+904070|Ambessa, The Wolf|6705
+904071|Ambessa, The Wolf|6705
+904072|Xin Zhao, Vigilant|6705
+904073|Xin Zhao, Vigilant|6705
+904074|Galio, Indefatigable|6705
+904075|Galio, Indefatigable|6705
+904076|Miss Fortune, Buccaneer|6705
+904077|Miss Fortune, Buccaneer|6705
+904078|Seraphine, Not Alone|6705
+904080|Seraphine, Not Alone|6705
+904248|Illaoi, Prophet of the Great Kraken|6588
+904249|Illaoi, Prophet of the Great Kraken|6588
+904277|Morgana, Vindictive|6588
+904314|Fury Rune|6567
+904315|Calm Rune|6567
+904316|Mind Rune|6567
+904317|Body Rune|6567
+904318|Chaos Rune|6567
+904319|Order Rune|6567
+905991|Kayle, Justified|6588
+906095|Kayle, Justified|6588
+906114|Gangplank, Naval|6588
+907588|Ahri, Nine-Tailed Fox|6286
+914323|Ezreal, Dashing|6483
+914324|Ezreal, Dashing|6483
+914325|Ezreal, Dashing|6483
+914326|Ezreal, Dashing|6483
+914327|Akali, Silent|6588
+914402|Swain, Visionary|6588
+916668|Lillia Fae Fawn|6567
+916669|Lillia Fae Fawn|6567
+916670|Lillia Fae Fawn|6567
+916878|Ahri, Nine-Tailed Fox|6286
+916943|Kennen, Heart of the Tempest|6588
+917119|Fury Rune|6588
+917120|Calm Rune|6588
+917123|Mind Rune|6588
+917140|Body Rune|6588
+917141|Chaos Rune|6588
+917151|Order Rune|6588
+917165|Akali, Rogue Assassin|6588
+917208|Amateur Demolitionist|6659
+917209|Banner of Conquest|6659
+917210|Bilgewater Tracker|6659
+917211|Brawl|6659
+917212|Lingering Animus|6659
+917213|Scorched Earth|6659
+917214|Rally for War|6659
+917215|Antagonistic Apparatus|6659
+917216|War Scout|6659
+917217|Runeblade Anvil|6659
+917218|Lost to the Sands|6659
+917219|Shimmering Swimmer|6659
+917220|Akali, Brash|6659
+917221|Coalesced Energy|6659
+917222|Detonation Amplifier|6659
+917223|Drakehound Packmaster|6659
+917224|Firebrand Raider|6659
+917225|Mordekaiser, Twice Slain|6659
+917226|Mordekaiser, Twice Slain|6659
+917227|Ekko, Revolutionary|6659
+917228|Ekko, Revolutionary|6659
+917229|Ziggs, Short Fused|6659
+917230|Ziggs, Short Fused|6659
+917231|Blossoming Dreamroot|6659
+917232|Consult the Heavens|6659
+917233|Entrenched Boar|6659
+917234|Iridescent Avian|6659
+917235|Ki Burst|6659
+917236|Life from Stone|6659
+917237|Sanctum Conservator|6659
+917238|Command: Attack|6659
+917239|Hunker Down|6659
+917240|Invigorating Bloom|6659
+917241|Storm Raptor|6659
+917242|Watchful Curator|6659
+917243|Ahri, Confident|6659
+917244|Ephemeral Ward|6659
+917245|Heartening Soul|6659
+917246|Hush|6659
+917247|Riven, Broken Blade|6659
+917248|Riven, Broken Blade|6659
+917249|K'Sante, Dauntless|6659
+917250|K'Sante, Dauntless|6659
+917251|Resplendent Rostrum|6659
+917252|Fanfare|6659
+917253|High Note|6659
+917254|Industrious Mechsmith|6659
+917255|Mysterious Chronomancer|6659
+917256|Parallel Convergence|6659
+917257|Resource Extractor|6659
+917259|Clanging Sentry|6659
+917260|Improvised Projectile|6659
+917261|Piltovan Guidebot|6659
+917262|Riptide Mage|6659
+917263|Supernova|6659
+917264|The Empyrean|6659
+917265|Ekko, Ingenious|6659
+917266|Ekko, Ingenious|6659
+917267|Gravity Field|6659
+917268|Kai'Sa, Rebel|6659
+917269|Scrutinizing Scope|6659
+917270|Clocktower Guardian|6659
+917271|Orianna, Mechanical Marvel|6659
+917272|Orianna, Mechanical Marvel|6659
+917273|Zero Point Inflection|6659
+917274|Hold 'Em|6659
+917275|Nazuman Ntofo|6659
+917276|Overloaded Traveler|6659
+917277|Pillaged Armory|6659
+917278|Raving Witness|6659
+917279|Skystrike Squadron|6659
+917280|Sneaky Zeebles|6659
+917281|Wrath of the Freljord|6659
+917282|Avalanche|6659
+917283|Elnuk Herd|6659
+917284|Primordial Roar|6659
+917285|Stalwart Goatherd|6659
+917286|Cataclysm|6659
+917287|Graves, Blasting Through|6659
+917288|K'Sante, Courageous|6659
+917289|K'Sante, Courageous|6659
+917290|Portable Portal|6659
+917291|Staunch Survivor|6659
+917292|Titanic Shrine|6659
+917293|Evelynn, Consuming|6659
+917294|Evelynn, Consuming|6659
+917295|Jarvan IV, Martial Paragon|6659
+917296|Jarvan IV, Martial Paragon|6659
+917297|Disposal Expert|6659
+917298|Momentary Companion|6659
+917299|Satchel Charge|6659
+917300|Siren of the Shallows|6659
+917301|Siren's Song|6659
+917302|Suave Negotiator|6659
+917303|The Waters' Wage|6659
+917304|An Offer You Can't Refuse|6659
+917305|Demon Shade|6659
+917306|Reckless Innovator|6659
+917307|The Good Stuff|6659
+917308|Bedeviling Stranger|6659
+917309|Bushwhack Trap|6659
+917310|Evelynn, In Control|6659
+917311|Evelynn, In Control|6659
+917312|Lulu, Whimsical|6659
+917313|Mechanical Bandit|6659
+917314|Ziggs, Explosive|6659
+917315|Ziggs, Explosive|6659
+917316|Riven, Deserter|6659
+917317|Riven, Deserter|6659
+917318|Transpositionist|6659
+917319|Concert Poster|6659
+917320|For Demacia!|6659
+917321|Herald of the Emperor|6659
+917322|Hunting Dog|6659
+917323|Meticulous Restorationist|6659
+917324|One-Two Punch|6659
+917325|Party Crasher|6659
+917326|Dune Devourer|6659
+917327|Mournful Spirit|6659
+917328|Rousing Display|6659
+917329|Steadfast Outrider|6659
+917330|Trifarian Captain|6659
+917331|Battlefield Armorer|6659
+917332|Demacian Illuminators|6659
+917333|Heimerdinger, Academy Instructor|6659
+917334|Jarvan IV, Royal Heir|6659
+917335|Jarvan IV, Royal Heir|6659
+917336|Dockside Lock-Up|6659
+917337|Mordekaiser, Dominating|6659
+917338|Mordekaiser, Dominating|6659
+917339|Seraphine, Not Alone|6659
+917340|Seraphine, Not Alone|6659
+917341|Ekko, Boy Who Shattered Time|6659
+917342|Chronobreak|6659
+917343|Ziggs, Hexplosives Expert|6659
+917344|Hexplosive Minefield|6659
+917345|Mordekaiser, Iron Revenant|6659
+917346|Realm of Death|6659
+917347|Orianna, Lady of Clockwork|6659
+917348|The Ball|6659
+917349|K'Sante, Pride of Nazumah|6659
+917350|Ntofo Strikes|6659
+917351|Blade of the Exile|6659
+917352|Seraphine, Starry-Eyed Songstress|6659
+917353|Encore|6659
+917354|Evelynn, Agony's Embrace|6659
+917355|Last Caress|6659
+917356|Jarvan IV, Exemplar of Demacia|6659
+917357|Demacian Standard|6659
+917358|Bandle Scouts' Academy|6659
+917359|Black Market|6659
+917360|Black Rose Sanctum|6659
+917361|Cosmic Vista|6659
+917362|Durand Memorial|6659
+917363|Firelights' Hideout|6659
+917364|Hunters' Circle|6659
+917365|Packed Amphitheater|6659
+917366|Rakelstake|6659
+917367|Ruined Monastery|6659
+917368|Neeko, Blending In|6659
+917369|Ekko, Boy Who Shattered Time|6659
+917370|Ziggs, Hexplosives Expert|6659
+917371|Mordekaiser, Iron Revenant|6659
+917372|Orianna, Lady of Clockwork|6659
+917373|K'Sante, Pride of Nazumah|6659
+917374|Seraphine, Starry-Eyed Songstress|6659
+917375|Evelynn, Agony's Embrace|6659
+917376|Jarvan IV, Exemplar of Demacia|6659
+917377|K'Sante, Courageous|6659
+917378|Aphelios, Exalted|6659
+917379|Ezreal, Dashing|6659
+917380|Yone, Blademaster|6659
+917381|Kayn, Unleashed|6659
+917382|Sett, Kingpin|6659
+917383|Packed Amphitheater|6659
+917392|Heimerdinger, Academy Instructor|6921
+917402|Ahri, Confident|6921
+917403|Ahri, Confident|6921
+917404|Akali, Brash|6921
+917405|Akali, Brash|6921
+917406|Graves, Blasting Through|6921
+917407|Lulu, Whimsical|6921
+917408|Forbidden Technique|6659
+917409|Incorrigible Construct|6659
+917410|Akali, Brash|6659
+917411|Orianna, Exquisite|6659
+917412|Orianna, Exquisite|6659
+917415|Whirling Twirligig|6659
+917418|Stoic Ferryman|6659
+917420|Battle Preparations|6659
+917421|Hunting Blind|6659
+917422|Strigian Oracle|6659
+917423|Trinket Peddler|6659
+917424|Seraphine, Inspiring|6659
+917425|Seraphine, Inspiring|6659
+917426|Spirit of the Forge|6659
+917427|Armored Tusker|6659
+917428|Bloodscent Swarm|6659
+917430|Seraphic Wyvern|6659
+917432|Explosimian|6659
+917433|Gutter Guardian|6659
+917435|Pitiless Stalker|6659
+917436|Angler Wyrm|6659
+917438|Protector's Shield|6659
+917439|Burn Away|6659
+917440|Raucous Anthem|6659
+917441|Remember the Fallen|6659
+917442|Riven, The Exile|6659
+917444|Riven, The Exile|6659
+917445|Ekko, Revolutionary|6659
+917446|Fury Rune|6659
+917447|Fury Rune|6659
+917448|Calm Rune|6659
+917449|Calm Rune|6659
+917450|Mind Rune|6659
+917451|Mind Rune|6659
+917452|Body Rune|6659
+917453|Body Rune|6659
+917454|Chaos Rune|6659
+917455|Chaos Rune|6659
+917456|Order Rune|6659
+917457|Order Rune|6659
+917459|Ahri, Confident|6659
+917461|Evelynn, In Control|6659
+917465|Kai'Sa, Rebel|6659
+917466|Seraphine, Not Alone|6659
+917486|Ekko, Boy Who Shattered Time|6659
+917487|Ziggs, Hexplosives Expert|6659
+917488|Mordekaiser, Iron Revenant|6659
+917489|Orianna, Lady of Clockwork|6659
+917490|Seraphine, Starry-Eyed Songstress|6659
+917491|Bomb|6659
+917492|Mech|6659
+917605|Seraphine, Starry-Eyed Songstress|6659
+917606|Seraphine, Starry-Eyed Songstress|6659
+917607|Lulu, Whimsical|6921
+917608|Fury Rune|6921
+917609|Calm Rune|6921
+917610|Mind Rune|6921
+917611|Body Rune|6921
+917612|Chaos Rune|6921
+917613|Order Rune|6921
+917614|Bird|6659
+917615|Empowered|6659
+917616|Buff|6659
+917617|Recruit|6659
+917618|K'Sante, Pride of Nazumah|6659
+917619|Jarvan IV, Exemplar of Demacia|6659
+917620|Riven, The Exile|6659
+917621|Evelynn, Agony's Embrace|6659
+917623|Banner of Conquest|6921
+917624|War Scout|6921
+917625|Shimmering Swimmer|6921
+917626|Firebrand Raider|6921
+917627|Iridescent Avian|6921
+917628|Life from Stone|6921
+917629|Watchful Curator|6921
+917630|Hush|6921
+917631|High Note|6921
+917632|Trinket Peddler|6921
+917633|Clanging Sentry|6921
+917634|Spirit of the Forge|6921
+917635|Hold 'Em|6921
+917636|Sneaky Zeebles|6921
+917637|Stalwart Goatherd|6921
+917638|Portable Portal|6921
+917639|Explosimian|6921
+917640|Satchel Charge|6921
+917641|Reckless Innovator|6921
+917642|Bedeviling Stranger|6921
+917643|Hunting Dog|6921
+917644|Party Crasher|6921
+917645|Rousing Display|6921
+917646|Battlefield Armorer|6921
+917660|K'Sante, Courageous|6659
+917661|Aphelios, Exalted|6659
+917662|Ezreal, Dashing|6659
+917663|Yone, Blademaster|6659
+917664|Kayn, Unleashed|6659
+917665|Sett, Kingpin|6659
+917811|Orianna, Exquisite|6921
+917812|Ekko, Revolutionary|6921
+920105|Ahri, Nine-Tailed Fox|6938
+920108|Evelynn, Agony's Embrace|6938
+920109|Kai'Sa, Daughter of the Void|6938
+920110|Akali, Rogue Assassin|6938
+920112|Packed Amphitheater|6938
+920156|K'Sante, Courageous|6921
+920157|K'Sante, Courageous|6921
+920163|K'Sante, Courageous|6921
+920164|K'Sante, Courageous|6921
+920173|Bomb // Gold|6921
+922469|Ekko, Boy Who Shattered Time|6947
+922470|Evelynn, Agony's Embrace|6947
+922471|Jarvan IV, Exemplar of Demacia|6947
+922472|K'Sante, Pride of Nazumah|6947
+922473|Mordekaiser, Iron Revenant|6947
+922474|Orianna, Lady of Clockwork|6947
+922475|Riven, The Exile|6947
+922476|Seraphine, Starry-Eyed Songstress|6947
+922477|Ziggs, Hexplosives Expert|6947
+922498|Kai'Sa, Daughter of the Void|6947
+922499|Volibear, Relentless Storm|6947
+922500|Jinx, Loose Cannon|6947
+922501|Darius, Hand of Noxus|6947
+922502|Ahri, Nine-Tailed Fox|6947
+922503|Lee Sin, Blind Monk|6947
+922504|Yasuo, Unforgiven|6947
+922505|Leona, Radiant Dawn|6947
+922506|Teemo, Swift Scout|6947
+922507|Viktor, Herald of the Arcane|6947
+922508|Miss Fortune, Bounty Hunter|6947
+922509|Sett, The Boss|6947
+922510|Ekko, Boy Who Shattered Time|6947
+922511|Ziggs, Hexplosives Expert|6947
+922512|Mordekaiser, Iron Revenant|6947
+922513|Orianna, Lady of Clockwork|6947
+922514|K'Sante, Pride of Nazumah|6947
+922515|Riven, The Exile|6947
+922517|Seraphine, Starry-Eyed Songstress|6947
+922518|Evelynn, Agony's Embrace|6947
+922519|Jarvan IV, Exemplar of Demacia|6947
+922520|Rumble, Mechanized Menace|6947
+922521|Draven, Glorious Executioner|6947
+922522|Rek'Sai, Void Burrower|6947
+922523|Ornn, Fire Below the Mountain|6947
+922524|Jax, Grandmaster at Arms|6947
+922525|Irelia, Blade Dancer|6947
+922526|Azir, Emperor of the Sands|6947
+922527|Ezreal, Prodigal Explorer|6947
+922528|Renata Glasc, Chem-Baroness|6947
+922529|Sivir, Battle Mistress|6947
+922530|Fiora, Grand Duelist|6947
+922531|Jhin, Virtuoso|6947
+922532|Rengar, Pridestalker|6947
+922533|Pyke, Bloodharbor Ripper|6947
+922534|Vi, Piltover Enforcer|6947
+922535|Lillia, Bashful Bloom|6947
+922536|Master Yi, Wuju Master|6947
+922537|Vex, Gloomist|6947
+922538|Ivern, Green Father|6947
+922539|Diana, Scorn of the Moon|6947
+922540|Leblanc, Deceiver|6947
+922541|Kha'Zix, Voidreaver|6947
+922542|Poppy, Keeper of the Hammer|6947
+922543|Akali, Rogue Assassin|6947
+922544|Renekton, Butcher of the Sands|6947
+922545|Zed, Master of Shadows|6947
+922546|Nasus, Curator of the Sands|6947
+922547|Shen, Eye of Twilight|6947
+922548|Jayce, Defender of Tomorrow|6947
+922549|Mel, Soul's Reflection|6947
+922550|Ambessa, Matriarch of War|6947
+922551|Kennen, Heart of the Tempest|6947
+922555|Ahri, Nine-Tailed Fox|6947
+922556|Darius, Hand of Noxus|6947
+922557|Jinx, Loose Cannon|6947
+922558|Kai'Sa, Daughter of the Void|6947
+922560|Lee Sin, Blind Monk|6947
+922564|Leona, Radiant Dawn|6947
+922572|Miss Fortune, Bounty Hunter|6947
+922576|Sett, The Boss|6947
+922580|Teemo, Swift Scout|6947
+922588|Viktor, Herald of the Arcane|6947
+922592|Volibear, Relentless Storm|6947
+922597|Yasuo, Unforgiven|6947
+922607|Draven, Glorious Executioner|6947
+922610|Rumble, Mechanized Menace|6947
+922611|Lucian, Purifier|6947
+922612|Rek'Sai, Void Burrower|6947
+922613|Ornn, Fire Below the Mountain|6947
+922615|Jax, Grandmaster at Arms|6947
+922616|Irelia, Blade Dancer|6947
+922617|Azir, Emperor of the Sands|6947
+922618|Ezreal, Prodigal Explorer|6947
+922619|Renata Glasc, Chem-Baroness|6947
+922620|Sivir, Battle Mistress|6947
+922621|Fiora, Grand Duelist|6947
+922622|Jhin, Virtuoso|6947
+922623|Rengar, Pridestalker|6947
+922624|Pyke, Bloodharbor Ripper|6947
+922625|Vi, Piltover Enforcer|6947
+922626|Lillia, Bashful Bloom|6947
+922627|Master Yi, Wuju Master|6947
+922628|Vex, Gloomist|6947
+922629|Ivern, Green Father|6947
+922630|Diana, Scorn of the Moon|6947
+922631|Leblanc, Deceiver|6947
+922632|Kha'Zix, Voidreaver|6947
+922633|Poppy, Keeper of the Hammer|6947
+922634|Akali, Rogue Assassin|6947
+922635|Renekton, Butcher of the Sands|6947
+922636|Zed, Master of Shadows|6947
+922637|Nasus, Curator of the Sands|6947
+922638|Shen, Eye of Twilight|6947
+922639|Jayce, Defender of Tomorrow|6947
+922640|Kennen, Heart of the Tempest|6947
+922641|Mel, Soul's Reflection|6947
+922642|Ambessa, Matriarch of War|6947
+922643|Annie, Dark Child|6947
+922644|Annie, Dark Child|6947
+922645|Garen, Might of Demacia|6947
+922646|Lux, Lady of Luminosity|6947
+922647|Master Yi, Wuju Bladesman|6947
+922648|Master Yi, Wuju Bladesman|6947
+922649|Lux, Lady of Luminosity|6947
+922650|Garen, Might of Demacia|6947
+922651|Lucian, Purifier|6947
+922696|Seraphine, Inspiring|6921
+922697|Kai'Sa, Rebel|6921
+922959|Black Market|6959
+922962|Cosmic Vista|6959
+922965|Hunters' Circle|6959
+922967|Yasuo, Unforgiven|6959
+923943|Seraphine, Not Alone|6705
+923944|Miss Fortune, Buccaneer|6705
+923945|Galio, Indefatigable|6705
+923946|Xin Zhao, Vigilant|6705
+923947|Ambessa, The Wolf|6705
+924004|Packed Amphitheater|6921
+924006|Sona, Harmonious|6322
+924950|Master Yi, Tempered|6567
+925835|Blazing Scorcher|6480
+925836|Brazen Buccaneer|6480
+925838|Chemtech Enforcer|6480
+925839|Disintegrate|6480
+925840|Flame Chompers|6480
+925841|Fury Rune|6480
+925842|Legion Rearguard|6480
+925843|Magma Wurm|6480
+925844|Noxus Hopeful|6480
+925845|Scrapyard Champion|6480
+925846|Jinx, Demolitionist|6480
+925847|Tryndamere, Barbarian|6480
+925848|Vi, Destructive|6480
+925849|Kadregrin the Infernal|6480
+925851|Seal of Rage|6480
+925852|Volibear, Furious|6480
+925853|Calm Rune|6480
+925854|Clockwork Keeper|6480
+925855|Defy|6480
+925856|En Garde|6480
+925857|Meditation|6480
+925858|Wielder of Water|6480
+925859|Discipline|6480
+925860|Wind Wall|6480
+925861|Seal of Focus|6480
+925864|Yasuo, Remorseful|6480
+925865|Mind Rune|6480
+925867|Stupefy|6480
+925868|Watchful Sentry|6480
+925869|Wraith of Echoes|6480
+925870|Unchecked Power|6480
+925871|Challenge|6480
+925872|Mobilize|6480
+925874|Body Rune|6480
+925876|Stormclaw Ursine|6480
+925877|Catalyst of Aeons|6480
+925878|Carnivorous Snapvine|6480
+925879|Volibear, Imposing|6480
+925880|Deadbloom Predator|6480
+925881|Miss Fortune, Captain|6480
+925882|Cemetery Attendant|6480
+925883|Chaos Rune|6480
+925884|Gust|6480
+925885|Rebuke|6480
+925886|Stealthy Pursuer|6480
+925887|Undercover Agent|6480
+925888|Traveling Merchant|6480
+925889|Kayn, Unleashed|6480
+925890|Maddened Marauder|6480
+925891|Jinx, Rebel|6480
+925892|Miss Fortune, Buccaneer|6480
+925893|Possession|6480
+925894|Seal of Discord|6480
+925895|Cruel Patron|6480
+925896|Cull the Weak|6480
+925897|Faithful Manufactor|6480
+925898|Hidden Blade|6480
+925899|Order Rune|6480
+925900|Soaring Scout|6480
+925901|Vanguard Captain|6480
+925902|Machine Evangel|6480
+925903|Grand Strategem|6480
+925904|Harnessed Dragon|6480
+925905|Seal of Unity|6480
+925906|Viktor, Leader|6480
+925907|Stormbringer|6480
+925922|Super Mega Death Rocket!|6480
+925925|Last Breath|6480
+925926|Siphon Power|6480
+925928|Altar to Unity|6480
+925929|Obelisk of Power|6480
+925932|Reaver's Row|6480
+925933|Targon's Peak|6480
+925934|The Grand Plaza|6480
+925935|Trifarian War Camp|6480
+925937|Void Gate|6480
+925939|Windswept Hillock|6480
+925940|Zaun Warrens|6480
+925949|Recruit|6480
+927147|Minion|6995
+927455|Fury Rune|6921
+927468|Calm Rune|6921
+927471|Mind Rune|6921
+927474|Body Rune|6921
+927476|Chaos Rune|6921
+927479|Order Rune|6921
